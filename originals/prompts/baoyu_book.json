@@ -1,0 +1,70 @@
+{
+  "name": "baoyu_book",
+  "prompt": "Vertical 3:4 portrait. Rephotograph the same Chinese boy from a slightly different angle. In a fleeting candid moment he has only just noticed a sound of singing by the railing. Turn the whole head slightly toward our LEFT in a natural 3/4 view looking out into the garden, looking absolutely straight ahead in the direction of his own nose, both pupils centered in naturally open, deep clear eyes gazing at something DISTANT; not looking at us. Tender, guileless radiance. Unusually handsome youthful face, boyish grace, full contours of the moon, healthy peach-blossom cheeks, beautiful black brows as though painted in ink lying level and relaxed, sideburns neatly tucked, naturally red unpainted lips just parted on the edge of a joyous smile. No sidelong glance, no squint, no smirk. No visible makeup. Original noble youth age 14-15, preserving his age, face shape, dimples. Same dark braid, small purple crown, chest and shoulders at slight angle, simple soft quiet cinnabar silk with an understated self-color woven blossom motif, cream crossed collar, single little amber-pink oval gem hanging from a plaited multicolour cord. Keep crown and pendant in frame. Behind him old wood and quiet green courtyard just washed by rain. undefined",
+  "refs": [
+    "originals/archive/before_rain/baoyu_book.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "rain_bao2",
+      "prompt": "Vertical 3:4 portrait. Rephotograph the same Chinese boy from a slightly different angle. In a fleeting candid moment he has only just noticed a sound of singing by the railing. Turn the whole head slightly toward our LEFT in a natural 3/4 view looking out into the garden, looking absolutely straight ahead in the direction of his own nose, both pupils centered in naturally open, deep clear eyes gazing at something DISTANT; not looking at us. Tender, guileless radiance. Unusually handsome youthful face, boyish grace, full contours of the moon, healthy peach-blossom cheeks, beautiful black brows as though painted in ink lying level and relaxed, sideburns neatly tucked, naturally red unpainted lips just parted on the edge of a joyous smile. No sidelong glance, no squint, no smirk. No visible makeup. Original noble youth age 14-15, preserving his age, face shape, dimples. Same dark braid, small purple crown, chest and shoulders at slight angle, simple soft quiet cinnabar silk with an understated self-color woven blossom motif, cream crossed collar, single little amber-pink oval gem hanging from a plaited multicolour cord. Keep crown and pendant in frame. Behind him old wood and quiet green courtyard just washed by rain. undefined",
+      "refs": [
+        "originals/archive/before_rain/baoyu_book.png"
+      ],
+      "asset": "originals/negatives/baoyu_book/face.png",
+      "sha256": "ab65602481e015acf6e11a98179dce6653200e121dc4fcc2d34519fff6a94beb",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baoyu_book-west",
+      "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the LEFT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/baoyu_book/west-guide.png"
+      ],
+      "asset": "originals/negatives/baoyu_book/west.png",
+      "sha256": "af7a66317b2d4d6185bb61e57684e10b31d4c3f772e153e34b9c3e810b140d6a",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baoyu_book-east",
+      "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the RIGHT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/baoyu_book/east-guide.png"
+      ],
+      "asset": "originals/negatives/baoyu_book/east.png",
+      "sha256": "529f25ad8ffaa97faf68acba128905f55dc96cf42b6e81b891760d72ba1a6864",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baoyu_book-lower",
+      "prompt": "Horizontal 3:2 fragment from the middle to the bottom of a Chinese costume portrait. Complete ONLY the bottom, cloth and natural drape over torso. No new hands. No face in this crop, no other figures. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/baoyu_book/lower-guide.png"
+      ],
+      "asset": "originals/negatives/baoyu_book/lower.png",
+      "sha256": "745cfe02ff8282f0e4f3dcd78301cf0f8c8046b5a0285cd98f4195c0ab30a16d",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "54cb148b10a5adcc6526be04968b92aa0317b94ba8d5224f72df1810f13d55cb"
+}

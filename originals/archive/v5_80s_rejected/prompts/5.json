@@ -1,0 +1,70 @@
+{
+  "name": "5",
+  "prompt": "Create one completely original cinematic portrait, standalone vertical 3:4 photograph, full native 1536×2048 pixels (2K or higher). Use the reference ONLY for the realistic analog film emulsion, grain, skin texture and palette. Do NOT reuse any person, hairstyle, set or composition. The person below is fictional and Chinese. One close film still from a long-lost masterpiece of 1980s mainland Chinese classical cinema, an intimate performance of Dream of the Red Chamber set in a late Ming noble household. This is one single full-bleed image, NO GRID. 85mm prime, chest-up medium close-up, eyes in exquisite focus, full top of hair included with just a little breathing room, textured woven silks and individual strands of black hair. Natural light actually coming from the location, photographic falloff, rich velvety darks, warm silver-halide print highlights with the finest visible 35mm grain, skin with real living fine pores and irregularities. Acutely observed, utterly beautiful, humane and natural, an unposed and unrepeatable moment. Distinct period Chinese beauty. Absolutely avoid airbrushed skin, glossy digital costume drama, beige washed-out haze, contemporary bangs, Korean beauty filters, lacquered lips, eyeliner, overdone blush, surgically pointed jaw, celebrity likeness, Qing Manchu palace hairstyles, glitter, text, borders, subtitles, graphic design or illustration. 史湘云. A cheerful 15 year old girl caught in the middle of an open fearless sunny laugh, natural teeth, her soft oval cheeks round into two little dimples, bright eyes looking up to her left. Expressive dark brows, an uncontrived unguarded spirit. Snow dusts her swept-up black hair. An authentic red wool felt winter cloak with white fur edge around her shoulders fills the lower frame. Outdoors by a low rustic split bamboo fence, snow-covered bare winter branches against a deep slate background, large snowflakes falling in midair.",
+  "refs": [
+    "originals/archive/v4_portraits/album1.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "5",
+      "prompt": "Create one completely original cinematic portrait, standalone vertical 3:4 photograph, full native 1536×2048 pixels (2K or higher). Use the reference ONLY for the realistic analog film emulsion, grain, skin texture and palette. Do NOT reuse any person, hairstyle, set or composition. The person below is fictional and Chinese. One close film still from a long-lost masterpiece of 1980s mainland Chinese classical cinema, an intimate performance of Dream of the Red Chamber set in a late Ming noble household. This is one single full-bleed image, NO GRID. 85mm prime, chest-up medium close-up, eyes in exquisite focus, full top of hair included with just a little breathing room, textured woven silks and individual strands of black hair. Natural light actually coming from the location, photographic falloff, rich velvety darks, warm silver-halide print highlights with the finest visible 35mm grain, skin with real living fine pores and irregularities. Acutely observed, utterly beautiful, humane and natural, an unposed and unrepeatable moment. Distinct period Chinese beauty. Absolutely avoid airbrushed skin, glossy digital costume drama, beige washed-out haze, contemporary bangs, Korean beauty filters, lacquered lips, eyeliner, overdone blush, surgically pointed jaw, celebrity likeness, Qing Manchu palace hairstyles, glitter, text, borders, subtitles, graphic design or illustration. 史湘云. A cheerful 15 year old girl caught in the middle of an open fearless sunny laugh, natural teeth, her soft oval cheeks round into two little dimples, bright eyes looking up to her left. Expressive dark brows, an uncontrived unguarded spirit. Snow dusts her swept-up black hair. An authentic red wool felt winter cloak with white fur edge around her shoulders fills the lower frame. Outdoors by a low rustic split bamboo fence, snow-covered bare winter branches against a deep slate background, large snowflakes falling in midair.",
+      "refs": [
+        "originals/archive/v4_portraits/album1.png"
+      ],
+      "asset": "originals/negatives/5/face.png",
+      "sha256": "2d25e84d8b61085d9605c54ca3cf98133424f95a2364d9a2cfc7d3a368bc8711",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "5-west",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the LEFT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/5/west-guide.png"
+      ],
+      "asset": "originals/negatives/5/west.png",
+      "sha256": "350c6d4daad59eb0808bbf1eac1c23fb0a68d32211ca390169a14987dac6b4f2",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "5-east",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the RIGHT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/5/east-guide.png"
+      ],
+      "asset": "originals/negatives/5/east.png",
+      "sha256": "773bd71e4005aff9c038644d2a7eec836bf25147b62d3bb5fa3a92fa28078ebb",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "5-lower",
+      "prompt": "Horizontal photo fragment exactly 3:2. This is the LOWER PART of a fully clothed period Chinese portrait. Extend the shoulders and the existing folded brocade garments DOWN through the grey space, chest in traditional crossed robe and draped sleeves only. Do not add a head or face or hands, no changes to zoom or framing. Keep all visible cloth patterns and precise collar lines, colours and borders continued, period appropriate texture. No new jewellery or props. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/5/lower-guide.png"
+      ],
+      "asset": "originals/negatives/5/lower.png",
+      "sha256": "367d88baa40b257e549aca24d3c67a0938beda24cf7acec5c8140d63c7e5e399",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "f03c4502f0d74cd87da0487465bc621115ab512731be910e1050045c032ac85b"
+}

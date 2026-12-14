@@ -1,0 +1,70 @@
+{
+  "name": "6",
+  "prompt": "New single 3:4 vertical photograph for an original Dream of the Red Chamber character. Close upper torso portrait filling most of the frame head to chest, crown of hair within frame with a little space. The reference is an earlier draft for setting and age ONLY. Redesign her face and pose completely, a fresh individual face with characteristic, memorable bone structure, delicate classical Chinese beauty, real and unposed. 妙玉 Miaoyu. Aloof, contemplative young Buddhist nun who still wears her hair, startlingly beautiful and austere. Three-quarter profile, looking down with cool precise concentration towards the dark green tea cup in her hand just below her chin. A slender and angular face, sculptural high cheekbones, slightly aquiline defined nose bridge, straight elegant fine eyebrows, long narrow single-lidded eyes, quiet closed lips, very calm. Dark ash and moon-white simple linen monastic robe, dark hair swept neatly into one unadorned knot, NO earrings or jewelry. Under the deep eaves of her hermitage, soft cold shadowless reflection of snow, grey wall and just one slender red plum twig in soft focus behind her. Keep cup, hand and any pot well inside the frame. Highest quality naturalistic live action photography, as though observed quietly in a real late Ming Jiangnan garden just after the rain. 清雅而鲜活，东方气韵，雨过初晴。 Cool clear open sky scattered through living foliage, a faint direction of sun, soft reflected warm light. Rich deep greens, restrained distinct colors, quiet negative space. Clean optical detail, moderate contrast, matte highlights rolling off softly, black hair with actual texture. No dramatic backlight, no glamour lighting or amber grading, glossy skin, HDR, bloom, special effects, painterly filter, plastic, lens flares, text, border or modern objects.  Subtle imperfections, no makeup, individual stray hairs, no ornate embellishment, no celebrity likeness. ",
+  "refs": [
+    "originals/archive/before_rain/6.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "rain_6",
+      "prompt": "New single 3:4 vertical photograph for an original Dream of the Red Chamber character. Close upper torso portrait filling most of the frame head to chest, crown of hair within frame with a little space. The reference is an earlier draft for setting and age ONLY. Redesign her face and pose completely, a fresh individual face with characteristic, memorable bone structure, delicate classical Chinese beauty, real and unposed. 妙玉 Miaoyu. Aloof, contemplative young Buddhist nun who still wears her hair, startlingly beautiful and austere. Three-quarter profile, looking down with cool precise concentration towards the dark green tea cup in her hand just below her chin. A slender and angular face, sculptural high cheekbones, slightly aquiline defined nose bridge, straight elegant fine eyebrows, long narrow single-lidded eyes, quiet closed lips, very calm. Dark ash and moon-white simple linen monastic robe, dark hair swept neatly into one unadorned knot, NO earrings or jewelry. Under the deep eaves of her hermitage, soft cold shadowless reflection of snow, grey wall and just one slender red plum twig in soft focus behind her. Keep cup, hand and any pot well inside the frame. Highest quality naturalistic live action photography, as though observed quietly in a real late Ming Jiangnan garden just after the rain. 清雅而鲜活，东方气韵，雨过初晴。 Cool clear open sky scattered through living foliage, a faint direction of sun, soft reflected warm light. Rich deep greens, restrained distinct colors, quiet negative space. Clean optical detail, moderate contrast, matte highlights rolling off softly, black hair with actual texture. No dramatic backlight, no glamour lighting or amber grading, glossy skin, HDR, bloom, special effects, painterly filter, plastic, lens flares, text, border or modern objects.  Subtle imperfections, no makeup, individual stray hairs, no ornate embellishment, no celebrity likeness. ",
+      "refs": [
+        "originals/archive/before_rain/6.png"
+      ],
+      "asset": "originals/negatives/6/face.png",
+      "sha256": "36cac90f9c2f26864aa2f622c9ffdefa257d710fd4d3bfafdf4da8a1bc4fd9ea",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "6-west",
+      "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the LEFT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/6/west-guide.png"
+      ],
+      "asset": "originals/negatives/6/west.png",
+      "sha256": "f2b99de8fffb511ed58591f6e216ca65b9e01f06a6edc69ebde93ea340487d97",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "6-east",
+      "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the RIGHT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/6/east-guide.png"
+      ],
+      "asset": "originals/negatives/6/east.png",
+      "sha256": "9d452029da2607a2003c366e335990adcd281ac247d0b63065a5e7b3288d8cb5",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "6-lower",
+      "prompt": "Horizontal 3:2 fragment from the middle to the bottom of a Chinese costume portrait. Complete ONLY the bottom, cloth and natural drape over torso. No new hands. No face in this crop, no other figures. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/6/lower-guide.png"
+      ],
+      "asset": "originals/negatives/6/lower.png",
+      "sha256": "5969c97f971c66800953f7f04979e9a860ac52ffd111fce68921f085e87fc09e",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "566343c98e9541383d86552679972207a5a9914237aaec92868c0512788fa785"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "roof-day",
+  "prompt": "OUTPAINT precisely, single horizontal 2.1654:1 photograph. Continue ONLY the flat grey band at the very TOP edge (9.8% of frame). Fill the entire gray band with a seamless continuation of the pale grey blue softly luminous sky with soft veils of cloud and a bit of the tree on the left. Add breathing room in the sky above the small round ornament at the apex of the pavilion roof. Maintain the existing photo pixel-for-pixel at EXACTLY the same size, scale, framing, position and colors, no cropping, no zooming and no other changes. Keep the green ornament, top of the round ball exactly 10% down from the top edge. No new objects, no text.",
+  "refs": [
+    "originals/iterations/references/roof-day.png"
+  ]
+}

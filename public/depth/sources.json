@@ -1,0 +1,247 @@
+{
+  "daguan_day": {
+    "depth": "979d7d16d8a5f8a1f15ddb4fec5cbb9939c119b7f7602f28e03657de27b60a24",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "17161c0e394f06426e43501edd5ee43f5da9557f72fabac90776366e1a4509d0"
+  },
+  "daguan_night": {
+    "depth": "853042bf13267805948822e71474fdb0069c5b5f91df36c803f17cffddc18282",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "7f7efb55c449eeb1348011acd62c985b100bb5682de4e966324893fc94c07c12"
+  },
+  "daoxiang_day": {
+    "depth": "163fdb2737dff44dd8a2feae3f8e91bd5138020077e4e573efd63117485d7e70",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "30cd497166235b0f1920386e35b3018cbbd219acad9e89b76e8589d578e755c8"
+  },
+  "daoxiang_night": {
+    "depth": "f7a7a086b6b52a2bad7549e35d958dfef9abfc13cf1ff049311c41685754aa84",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "9c7644040850f6781282c284c4c9828b14155ae7b5ca8e2b0e56fb3bb586565e"
+  },
+  "fengjie_day": {
+    "depth": "bfac0d9a35eb085220047a589621444d9ada325d48945e5736fdff62a66157f8",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "555125d05f05a9ac00ba5fa0c4c30fc66e0961af8d4e59369b3d505f9fe3058f"
+  },
+  "fengjie_night": {
+    "depth": "5e40fb6503de45d5c4e529e45ed3a339d367e94bc515f80f004b7b27b7bc0ae8",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "54331f24747dd19a1ad8a8927b3c97b1b4b1771f8f072948a3a7ae4cf6d7347e"
+  },
+  "garden_aerial": {
+    "depth": "2d0b5e947ec23b997531461e476ac46cbd71936fd23225df7eccc5c7392b3682",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "7154b6900a5416cb49b32094f53029cc23ab85ad03e1a5442ee123925b1b4a97"
+  },
+  "heng_1_day": {
+    "depth": "8378d61f9c4834053fac7db8fa5a82364ef2e583b29e86b3b5029a0b0224bee5",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "5d16df2978ce9ab21dfcf700509b90ad6cf89082c2c116eaaca0ddc7cee5155b"
+  },
+  "heng_1_night": {
+    "depth": "9b65081b986b8ac689d1182ed455db8164a3b326f8fa313d098df3a6466a83e0",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "1368361299f2227d2b3174c2f4dee1db43b622c351945a52af9fd12a77ffcc81"
+  },
+  "heng_2_day": {
+    "depth": "7c1661f3f286ac7f52636d8f35d2ee65144e60c2f52351324430c629d45013b0",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "028568118135595982fd56cb40bd9d5b91edf7b0cb6777bff03f6a6721c34482"
+  },
+  "heng_2_night": {
+    "depth": "725e58d36a509e2cc3d720842a6aa57b6e10a37575cbd8269c30de961fd1ea2f",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "2cd52b3ee73120f09679eacf96a3ffdfac95065dcc13eced76eda5d8f2a615d8"
+  },
+  "heng_3_day": {
+    "depth": "f48541be21065c5d81d1efacd99f851e19a9e110825a5479ab2f2eb5e5dc94c5",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "95adde1940e1dff02650e61c45c8a1930f438e363b9efedaac566ba2dc4da293"
+  },
+  "heng_3_night": {
+    "depth": "cb95c6c9ccaa7d4862e71479ee59b00997a11961923f842abf455035294dc2e0",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "dd6003bb7913fd18cc282f0b84be7063d7b367b8fb29c6990de55cd03a67b842"
+  },
+  "heng_4_day": {
+    "depth": "b61bb5d1a1620f87230520b7fcebb9f878125fd50f2420c93fbd709ee65133d9",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "d87ebe9b1b507155ed0d2364d2fe22d2f854623e66c5bfa396452daab3ea3fd7"
+  },
+  "heng_4_night": {
+    "depth": "950821fd2345dd44fb2d56bb951b5ff0c449faa0052e8c0c69f76334a5e4b014",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "47e1ef31f82988bfc45ffb807c1b715f802c50bfc8a2de0d54d7fb84d3881615"
+  },
+  "ink_day": {
+    "depth": "d286a79758c6a97e59a46d92f4aa615cc634836a351b0688715138c8827d3319",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "703bc831c3d7afbf3cb10a32c46f51e5cff2e5ea559d509fd740b8c70ed307fb"
+  },
+  "ink_night": {
+    "depth": "15bd66aefbfb9d3b3130bc52d9ae13385211f4a3d59738b46d6d152f27e61f5c",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "abee9a691338234220835f47e809d5353ffb1e05590d42f7920a3a41869e6ad9"
+  },
+  "longcui_day": {
+    "depth": "994d85ef57b36a8eb87b009805f0d6e5f4e355769595640ce40a21f874034c52",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "56ef3fd635952cee32f85b65c9d57606f0d7479fc0015b9e383e311358700d8a"
+  },
+  "longcui_night": {
+    "depth": "709de8749f9ea7bb2ff5c84cf4d97524c1d55166a8456b52ba1746f673ad63e8",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "3cb67e8a2df3a4e82578daaf2a61aa2df38c49bb8441e3e63be03928f7fe8f7f"
+  },
+  "luxue_day": {
+    "depth": "239afe1c70f44eeee174cb036d925e86218c32f8c6359118bf6777718cb10e6a",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "279814c3f77633b2158185cb1c130b987cdbe9fe26366f8d0c567ebe3356429e"
+  },
+  "luxue_night": {
+    "depth": "657eca7555227e909713191cf4472590354d21ae639b05c21804c969067bdef0",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "a6ae52fabfc4feec9b5363000eca3d0a8f405312c70e570797677880d2b602bc"
+  },
+  "nuanxiang_day": {
+    "depth": "71b47d2e97c4e5e17e3baf950ed143e88e18bf99791a25bbf884f24205429c54",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "bba1eddfcd6f3d6777cc5e53c66018b4b0fab876665bd7b89e724113bbcf66d7"
+  },
+  "nuanxiang_night": {
+    "depth": "b9e523bf8528a0f79ace3371fccf5275e36a3670c393c4846aa47df269b9a49a",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "b3e68cf36d737e7ccc7d9c3785f0bf3369fcf91f12ca525364ae7ba6d5e52456"
+  },
+  "ouxiang_day": {
+    "depth": "1dbe9e6fcf35ab207c5ff22da92c3985d1650228a4cd7d01107c3e3cdb1b9514",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "b60b1b7984ee2695d06d1eb4b15ca030f1545b4d9b13b120f80a9aa8ac6b5023"
+  },
+  "ouxiang_night": {
+    "depth": "82e61550df09c21ca9df0dc26a1d2b88248972dfddc38438de4100dc60af4fa7",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "ecfa85031324ed1fa7ecfb34b10d835afb6c1332f824e90883b1052843ad6e16"
+  },
+  "qinfang_day": {
+    "depth": "3522053bf7d131acc040a779d9d2465420f8972063c185ad0d18be4f695b2af7",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "a293f647ef6c285c9e0860578ef8de0fa42ba5cfae850342d6a678f7611aa3e2"
+  },
+  "qinfang_night": {
+    "depth": "cfc5244b1b75cd04f9588df2a74402643226ff5792dcfb075e9164b517c180fd",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "b3033c3c611e91d46987d335c9cfc8d00668599a59ae93f3eeee8455eff24cff"
+  },
+  "qiushuang_day": {
+    "depth": "8f3db305c347a2583fd239f64c3c774eb8dedbc04ae7c6d06a6553777469f9a7",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "873d145d94e3f75e14951118b7634a6bda565b53d1375c8f9ebb232b32952460"
+  },
+  "qiushuang_night": {
+    "depth": "cbe84713d8c809d22c03c487085b8340590ab3f48b6ad41fcb1334a20c8cf947",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "938831352fe00eb427449318082b4217ce96af94cc76051e45e0aee7d6442ce0"
+  },
+  "taixu_day": {
+    "depth": "8fa33fa42a8158d701d6863febce8dc148972728e53d9dddcc5309a26e0c32db",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "4bc61f0f173d9471c6d5353fb2977a5b26d0363d0e51e2c84eabd8dd88fc11c9"
+  },
+  "taixu_night": {
+    "depth": "624c4c172f8e1003cf80dd93b241c04f60492bfc2e526e3fa35c9e92b280a673",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "e39e2b65a2bc017b7726bc2bb1cfa58a4c447129541cb162b857e148e6843265"
+  },
+  "xiao_1_day": {
+    "depth": "0a2b2d38fcf54d39ea98fd4ad51444272020a2581ad11847cd801aa4c31d0a2a",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "da466da587fd174d2e6afa0140e75ff9d761d9978c9c0599098800d836520fd8"
+  },
+  "xiao_1_night": {
+    "depth": "7db753c6a9414e484183aa658ef78219529cf2265154453d9a2d4fef5c35b07e",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "3e51157b34fe168a07f566d77cf52e4ebe3fad1a754bc8b8cf04f36641216bcf"
+  },
+  "xiao_2_day": {
+    "depth": "28698ee4f5dee97a9eb623dbc8b12843f601f756099050cc1a427802c76885a2",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "1b6995a33189d6b00417b9414dab0c1ea46787ffba788cb8d7091b9622956927"
+  },
+  "xiao_2_night": {
+    "depth": "4fc33c132b271c997ba60a84fd0771eefcddd84a19df0cce4f6a5088fc4d1943",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "7f3bab32516a5461fa40c0390980b61b7559f2de63261ffc818731fa6146ef54"
+  },
+  "xiao_3_day": {
+    "depth": "93a39e21e60571d2b603e85542f9f8d6b4449a90cec5dacd93dd33061360df7d",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "7eea9fb74db7df7be7065e136a69eb06ecc902312194d5b844087dc5a4a1c1d8"
+  },
+  "xiao_3_night": {
+    "depth": "073a68c11f04728690b2a048fd4a1b9617477cb59715bef6e73dbffcd76c60dd",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "905c0e5b5655f828dd8df6dc8ff986a7081bd469d3edaecb75b805bc1568e33b"
+  },
+  "xiao_4_day": {
+    "depth": "d31fa78610d1406dfad1521c685b43e11f650115a8b411af0e0f7cc81fed1c32",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "61515eead36ea109ca00c33473387177450609ff4fa90086749615c9547a7b57"
+  },
+  "xiao_4_night": {
+    "depth": "1ca8e53ff4d4dd0ba2975e384c82642007dfee4afd898113d9a9588d8001d67a",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "e60570118978fefff029971924acd35a4f3ef772514349b02ef6a8b4d8c58c15"
+  },
+  "yi_1_day": {
+    "depth": "93dab2dc7c5829e6f8c03083f693d148b10cfde42d81e1860eadc158d2d438f7",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "67f971d512efbecfca9c78bc25958066f0d4fd0b9f496fe27ec080b2fd7c4041"
+  },
+  "yi_1_night": {
+    "depth": "25d8f80c7e398dce6d229996a9848775e2de3807a953a5e471814029d4a0848c",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "ca4f58abbff5bd535d70915d8310f0d905f9c03372f365c5775209b5d45efbaf"
+  },
+  "yi_2_day": {
+    "depth": "ddbd9975d3d177e0724d7ef82426c31b8b3aaf83ef0490d4dbb15a9e892b5633",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "af538bc7e6cd02d6403b09bd4f7dac765e88a17ad19bab68ecc9b0fc4a5b420e"
+  },
+  "yi_2_night": {
+    "depth": "ce9951233112a1bd1b381207b3c40bada91d3bc859a128515aa39dd35b5d0fa7",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "ba9e326754d2fc266f4fae5dbc3e83ab14d94949441cdd29e0cac47745c5d7cf"
+  },
+  "yi_3_day": {
+    "depth": "e1dac51d20af331f151b536b503b7aef98b55d500028080bf3d763295a5ebd26",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "e222657e540d0eb1bbda977e71d419cabe6391a1220379df9c7a1101d68cdf60"
+  },
+  "yi_3_night": {
+    "depth": "d4bfd4bb83cf145a4d51e401db452a892ef3c1845c0df5ed45ab304010ae8484",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "218b18b323ddef7e5d66db127726fc1d6f340889053f147fe3f0b2b02c10d8a1"
+  },
+  "yi_4_day": {
+    "depth": "792363fa4b48747eef94df5dce3da86e435c015444bc973b49f6053603bd90b7",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "1cde2412c3ea22d584baeafe799d9253e2190e1423afc01b3372926d4b564e23"
+  },
+  "yi_4_night": {
+    "depth": "933680bdf3975a9c47d52b34d228a8f24dd496e77f3c7eb83251cc29b9757bcc",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "0b0b7b314fc3d3079afaee32b6bf5fc30925756525713c72c388d0a262ded194"
+  },
+  "ziling_day": {
+    "depth": "4c0f8259dd9d01c70a07666dd9740c861c30d91358fe43bfd1ab194b154e7b36",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "cbc9de65cbaa55bf27b5fbf424e0dc60090c36a6d05baff37571f854bc3dfc7e"
+  },
+  "ziling_night": {
+    "depth": "85d61d1c945a66680b0aac726e199607a34877b79f2f200e9a924ba9c649ae45",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "d0d15c0f56e37f169ac12696d9df28db68f67035149c258a4282411b17c94369"
+  }
+}

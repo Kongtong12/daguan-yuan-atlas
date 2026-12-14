@@ -1,0 +1,7 @@
+{
+  "name": "xiao_4_night",
+  "prompt": "Make a perfectly aligned night lighting pass for this single photograph, 16:9 horizontal. Preserve EVERY detail at the exact same X Y locations; camera locked, no zoom, crop, shift or change to subjects, expression, faces, gaze, props or architecture. Only lighting changes. A real ink blue dusk with natural, low contrast, luminous and legible shadows, quiet subtle atmospheric night photography. Gentle warm highlights, never glossy, no heavy grade or bloom. Cool autumn rain on the bamboo outside. The paper lamp at left is lit, a warm light on the paper and just a soft bounce on her cheek.  No overlays, text or new figures.",
+  "refs": [
+    "originals/scenes/xiao_4_day.png"
+  ]
+}

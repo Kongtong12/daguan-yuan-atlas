@@ -1,0 +1,9 @@
+{
+  "name": "xiao_4_night",
+  "prompt": "Edit image 1 ONLY by relighting it to a rainy autumn evening, using image 2 exclusively as lighting reference, image 3 as a likeness reference. Precision registration, same camera frame, no changes of size, crop, architecture, every book, table and the exact face, hand, hairpin, silhouette, gaze and fine details of the younger girl IN IMAGE ONE. Keep her very young delicate appearance and small face. The lamp inside the gauze globe on her left is now alight, amber grazing light from the left gently caresses her cheek, but cool rain on bamboo is visible beyond the window. Deep quiet natural blue night, readable shadows. One immersive full-bleed horizontal 16:9 frame, highest available detail, aim 2560x1440. A remarkably beautiful live-action historical art film still, A Dream of Red Mansions, shot on location, late imperial Chinese literati taste, exquisite authenticity. Cinematography on 35mm Fuji film, carefully composed unhurried observational long take, lyrical stillness, soft directional natural light, luminous highlights, deep translucent shadows, subtle fine grain. Tangible texture, muted nuanced mineral greens, naturally aged nanmu wood with dark patina, real weathering, moist stone, optically crisp telling details. No graphic design, no titles, absolutely NO visible letters or symbols, no watermark, no border, no modern elements, no Manchu headdress, no CGI, no fantasy glow, no illustration, no overprocessed HDR.",
+  "refs": [
+    "originals/scenes/xiao_4_day.png",
+    "originals/iterations/references/xiao_4_night.png",
+    "originals/daiyu_book.png"
+  ]
+}

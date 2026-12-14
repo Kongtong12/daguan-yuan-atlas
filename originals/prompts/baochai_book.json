@@ -1,0 +1,95 @@
+{
+  "name": "baochai_book",
+  "prompt": "Edit this single portrait in place. Keep the exact size and position of EVERYTHING and make only three tiny local retouches. The big white blossoms and pearls on her bun on image LEFT are replaced with a single simple polished ivory white jade hairpin. Remove the little dangling ornaments on the right of the hair. Remove the long drop earring completely, restoring a few authentic fine black strands in its place. Keep identical black hair silhouette. All other pixels must remain EXACTLY as they are, especially face, eyes, luminous backlighting, hair texture, skin tone, gold necklace and lock, open book, the dress and background. No crop, no zoom. A seamless realistic contemporary poetic Chinese art film portrait with shimmering natural sunlight. Same vertical aspect ratio 4:5.",
+  "refs": [
+    "originals/archive/portraits/baochai_book.png",
+    "originals/iterations/baochai-retouch.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    207,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "baochai_book",
+      "prompt": "Edit this single portrait in place. Keep the exact size and position of EVERYTHING and make only three tiny local retouches. The big white blossoms and pearls on her bun on image LEFT are replaced with a single simple polished ivory white jade hairpin. Remove the little dangling ornaments on the right of the hair. Remove the long drop earring completely, restoring a few authentic fine black strands in its place. Keep identical black hair silhouette. All other pixels must remain EXACTLY as they are, especially face, eyes, luminous backlighting, hair texture, skin tone, gold necklace and lock, open book, the dress and background. No crop, no zoom. A seamless realistic contemporary poetic Chinese art film portrait with shimmering natural sunlight. Same vertical aspect ratio 4:5.",
+      "refs": [
+        "originals/archive/portraits/baochai_book.png",
+        "originals/iterations/baochai-retouch.png"
+      ],
+      "areas": [
+        [
+          138,
+          18,
+          413,
+          345,
+          22
+        ],
+        [
+          690,
+          72,
+          915,
+          249,
+          22
+        ],
+        [
+          344,
+          589,
+          429,
+          776,
+          12
+        ]
+      ],
+      "asset": "originals/negatives/baochai_book/face.png",
+      "sha256": "b34f3522be6dfadee60d4e6ec2db68f565835cf8306c02641c76fc31dfcc0cca",
+      "native": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "name": "baochai_book-west",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the LEFT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/baochai_book/west-guide.png"
+      ],
+      "asset": "originals/negatives/baochai_book/west.png",
+      "sha256": "a648b03a2426e7eab344233fe0e142f98ea9b30947c3b188c10a732970e373a2",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baochai_book-east",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the RIGHT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/baochai_book/east-guide.png"
+      ],
+      "asset": "originals/negatives/baochai_book/east.png",
+      "sha256": "c397df7c5735e887120c226898ece562aabf8610c2899c5d3e721006f6118631",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baochai_book-lower",
+      "prompt": "Please OUTPAINT ONLY THE GRAY to complete this fragment of a radiant contemporary Chinese art film. The MOST important thing: the open blue embroidered BOOK at the right is a FULL LARGE BOOK held in the girl's hands, its navy blue silk cover continues ALL THE WAY down to the bottom right corner. A delicate natural right hand in the lower foreground holds the bottom left corner of this book, fingers visible on front cover. The book occupies the lower right 40 percent of the image. No writing, no text. Keep existing pixels and placement of gold lock on silk and the open book exactly as seen, precisely extend the brocade gown, flowers, hand and large open book. Do not show the head or change the camera. Fully eliminate ALL grey. Matching side backlight, woven silk, 3:2 horizontal, 1536 x 1024.",
+      "refs": [
+        "originals/negatives/baochai_book/lower-guide.png"
+      ],
+      "asset": "originals/negatives/baochai_book/lower.png",
+      "sha256": "c23d4635ed72fc4d19978bc5c51fac882fc1cd3a58c8cbaec0a7f32c0ddda626",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "0f745d79091cb2e008d8a1bdd60a0e89f2dc9d6038f7a198ba12fbea3ab36d6a"
+}

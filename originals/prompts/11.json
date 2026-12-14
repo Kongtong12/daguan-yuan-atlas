@@ -1,0 +1,72 @@
+{
+  "name": "11",
+  "prompt": "One breathtaking ORIGINAL character portrait. Single vertical 3:4 photograph, 1536x2048 or larger if possible, upper torso, crown completely in frame with a little headroom and the face filling about half of the image height, a single candid dramatic moment. Use images 1 and 2 ONLY as precise benchmarks for photographic artistry, beauty, brilliant eyes, light and texture. Create an entirely different new Chinese face, from the description, no casting likenesses; no copying either woman's features, expression or backdrop. A still from a present-day poetic Chinese art film set in a late Ming Chinese garden, shot on location. Exceptional classical East Asian beauty with a living, deeply personal expression. Ultra-photorealistic, 85mm fast prime lens, luminous clear air, warm translucent jade skin with tiny natural pores, dewy catchlights, fine hair catching a halo of soft sun, delicate silk jacquard, real sunlight pouring from softly behind to one side with generous bounced light on the face. Silvery whites, rich nuanced colors, soft natural bokeh. Naturally grown glossy black hair swept up from authentic hairline with fine windblown wisps. No contouring, airbrushing, glam makeup, extreme V chin, dull shadows, yellow cast, artificial hair, watermarks, text, frame or contemporary objects. A serenely beautiful and tender older sister of 24. Classical pure orchid-like beauty. Oval face with soft full jawline, graceful elongated eyebrows, smiling kindly down to her right, radiating warmth and gentleness without makeup. Ink-black hair gathered simply, one plain wood pin. Exquisite plain moon-white and mist green ramie and silk robes. Rustic limewashed cottage wall, bamboo shadows, pure white apricot blossoms at a small open window and delicate potted orchid.",
+  "refs": [
+    "originals/archive/portraits/daiyu_book.png",
+    "originals/archive/portraits/baochai_book.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "11",
+      "prompt": "One breathtaking ORIGINAL character portrait. Single vertical 3:4 photograph, 1536x2048 or larger if possible, upper torso, crown completely in frame with a little headroom and the face filling about half of the image height, a single candid dramatic moment. Use images 1 and 2 ONLY as precise benchmarks for photographic artistry, beauty, brilliant eyes, light and texture. Create an entirely different new Chinese face, from the description, no casting likenesses; no copying either woman's features, expression or backdrop. A still from a present-day poetic Chinese art film set in a late Ming Chinese garden, shot on location. Exceptional classical East Asian beauty with a living, deeply personal expression. Ultra-photorealistic, 85mm fast prime lens, luminous clear air, warm translucent jade skin with tiny natural pores, dewy catchlights, fine hair catching a halo of soft sun, delicate silk jacquard, real sunlight pouring from softly behind to one side with generous bounced light on the face. Silvery whites, rich nuanced colors, soft natural bokeh. Naturally grown glossy black hair swept up from authentic hairline with fine windblown wisps. No contouring, airbrushing, glam makeup, extreme V chin, dull shadows, yellow cast, artificial hair, watermarks, text, frame or contemporary objects. A serenely beautiful and tender older sister of 24. Classical pure orchid-like beauty. Oval face with soft full jawline, graceful elongated eyebrows, smiling kindly down to her right, radiating warmth and gentleness without makeup. Ink-black hair gathered simply, one plain wood pin. Exquisite plain moon-white and mist green ramie and silk robes. Rustic limewashed cottage wall, bamboo shadows, pure white apricot blossoms at a small open window and delicate potted orchid.",
+      "refs": [
+        "originals/archive/portraits/daiyu_book.png",
+        "originals/archive/portraits/baochai_book.png"
+      ],
+      "asset": "originals/negatives/11/face.png",
+      "sha256": "328d41624b492d4642c1a9da7b7fa1186a49446c6890cc305330f5b17ad9eae3",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "11-west",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the LEFT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/11/west-guide.png"
+      ],
+      "asset": "originals/negatives/11/west.png",
+      "sha256": "41d1872309459ca1c6a684d0b4b3468c5b7bf31fa90b5731a861d9f60379aec2",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "11-east",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the RIGHT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/11/east-guide.png"
+      ],
+      "asset": "originals/negatives/11/east.png",
+      "sha256": "0e20f4075de0e9efd61d72c9421cce61090eca4499c185e834e854f7ea8eb990",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "11-lower",
+      "prompt": "Horizontal photo fragment exactly 3:2. This is the LOWER PART of a fully clothed period Chinese portrait. Extend the shoulders and the existing folded brocade garments DOWN through the grey space, chest in traditional crossed robe and draped sleeves only. Do not add a head or face or hands, no changes to zoom or framing. Keep all visible cloth patterns and precise collar lines, colours and borders continued, period appropriate texture. No new jewellery or props, complete only what is already there. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/11/lower-guide.png"
+      ],
+      "asset": "originals/negatives/11/lower.png",
+      "sha256": "1cb4753ae2b0eae91096b3d6954a296445180a0f60dd838d2dc94a4af7f51420",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "12141f1f55298cdd644fac01915c932ef3854dde3d77ec87816f75b04757e538"
+}

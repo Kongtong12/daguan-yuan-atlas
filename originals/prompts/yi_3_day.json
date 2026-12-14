@@ -1,0 +1,8 @@
+{
+  "name": "yi_3_day",
+  "prompt": "Edit the FIRST image only and keep the exact perspective and composition of its beautiful antique interior with carved circular archways. Remove the two illegible gold writing marks on the arch lintel at the very center at x=51%, y=26%. Replace those two panels with the SAME CONTINUOUS carved openwork floral pattern as the adjacent carved wood flowers. Absolutely no writing, plaques, glyphs, or symbols. Also turn the small distant boy around so he faces just slightly to the camera's right as seen in reference image 2 instead of away from camera; same small full-length figure at far distance in a silver red robe, small gold crown. Keep all sizes as in the first image. No additional changes.\nOne immersive full-bleed horizontal 16:9 frame, highest available detail, aim 2560x1440. A remarkably beautiful live-action historical art film still, A Dream of Red Mansions, shot on location, late imperial Chinese literati taste, exquisite authenticity. Cinematography on 35mm Fuji film, carefully composed unhurried observational long take, lyrical stillness, soft directional natural light, luminous highlights, deep translucent shadows, subtle fine grain. Tangible texture, muted nuanced mineral greens, naturally aged nanmu wood with dark patina, real weathering, moist stone, optically crisp telling details. No graphic design, no titles, absolutely NO visible letters or symbols, no watermark, no border, no modern elements, no Manchu headdress, no CGI, no fantasy glow, no illustration, no overprocessed HDR.",
+  "refs": [
+    "originals/iterations/yi_arch_study.png",
+    "originals/archive/scenes/yi_4_day.png"
+  ]
+}

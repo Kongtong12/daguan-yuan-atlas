@@ -1,0 +1,7 @@
+{
+  "name": "5-lower",
+  "prompt": "Horizontal photo fragment exactly 3:2. This is the LOWER PART of a fully clothed period Chinese portrait. Extend the shoulders and the existing folded brocade garments DOWN through the grey space, chest in traditional crossed robe and draped sleeves only. Do not add a head or face or hands, no changes to zoom or framing. Keep all visible cloth patterns and precise collar lines, colours and borders continued, period appropriate texture. No new jewellery or props, complete only what is already there. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+  "refs": [
+    "originals/negatives/5/lower-guide.png"
+  ]
+}

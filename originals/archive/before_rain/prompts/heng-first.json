@@ -1,0 +1,8 @@
+{
+  "name": "rain_heng_4_day",
+  "prompt": "Single horizontal 16:9 live action film still. Image 1 is the exact identity, age and costume to use. Reshoot image 2, matching the exact framing, architecture, furniture and every object's position and scale, full bleed. Highest quality naturalistic live action photography, as though observed quietly in a real late Ming Jiangnan garden just after the rain. 清雅而鲜活，东方气韵，雨过初晴。 Cool clear open sky scattered through living foliage, a faint direction of sun, soft reflected warm light. Rich deep greens, restrained distinct colors, quiet negative space. Clean optical detail, moderate contrast, matte highlights rolling off softly, black hair with actual texture. No dramatic backlight, no glamour lighting or amber grading, glossy skin, HDR, bloom, special effects, painterly filter, plastic, lens flares, text, border or modern objects. Same beautiful Xue Baochai in both photos. Keep her precise face and youthful age from the first, the full gently rounded cheeks and luminous expressive almond eyes, delicate calm and generosity. Settled in a book she has just found a line she loves, barely perceptible quiet smile, eyes lowered. 明净含蓄，清雅雪洞素室。Cool vine shadows trembling across white lime plaster, muted honey and faded lotus pale lavender silk, small matte golden lock. Thin paper in old book. Unglazed porcelain vase with yellow chrysanthemums, neutral color, restrained chiaroscuro.",
+  "refs": [
+    "originals/baochai_book.png",
+    "originals/archive/before_rain/scenes/heng_4_day.png"
+  ]
+}

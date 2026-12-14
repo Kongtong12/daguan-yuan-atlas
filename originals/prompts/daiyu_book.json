@@ -1,0 +1,70 @@
+{
+  "name": "daiyu_book",
+  "prompt": "按用户指定直接保留林黛玉原片，向发髻、窗光和衣袖外延。",
+  "refs": [
+    "originals/archive/portraits/daiyu_book.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    207,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "daiyu_book",
+      "prompt": "按用户指定直接保留林黛玉原片，向发髻、窗光和衣袖外延。",
+      "refs": [
+        "originals/archive/portraits/daiyu_book.png"
+      ],
+      "asset": "originals/negatives/daiyu_book/face.png",
+      "sha256": "d203007211d48418dee474b065490f395302c40c4a9cfbe990c2e457bbd93911",
+      "native": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "name": "daiyu_book-west",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the LEFT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/daiyu_book/west-guide.png"
+      ],
+      "asset": "originals/negatives/daiyu_book/west.png",
+      "sha256": "304bdc706f704b5d637a740b612d2bc650dc8d202257d0bbb0b846806d5c66de",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "daiyu_book-east",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the RIGHT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/daiyu_book/east-guide.png"
+      ],
+      "asset": "originals/negatives/daiyu_book/east.png",
+      "sha256": "3f05d109364fbb31ad3ba64b0ba4e349c6bea4830d7fcd9749db09f163fc4db1",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "daiyu_book-lower",
+      "prompt": "Horizontal photo fragment exactly 3:2. This is the LOWER PART of a fully clothed period Chinese portrait. Extend the shoulders and the existing folded brocade garments DOWN through the grey space, chest in traditional crossed robe and draped sleeves only. Do not add a head or face or hands, no changes to zoom or framing. Keep all visible cloth patterns and precise collar lines, colours and borders continued, period appropriate texture. No new jewellery or props, complete only what is already there. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of a contemporary Chinese poetic art film, luminous sunlight on fine hairs, silk textures, fresh radiant color. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/daiyu_book/lower-guide.png"
+      ],
+      "asset": "originals/negatives/daiyu_book/lower.png",
+      "sha256": "ec9633b79f23c4fbc7d2813dc2e92dba642e28ec1e1e17f7bf89b11b5cb594b0",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "df15aa6493a1d394604a50868e5887ebeb0088a47bedad39d837f912af4d300d"
+}

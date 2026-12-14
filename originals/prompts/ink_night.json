@@ -1,0 +1,7 @@
+{
+  "name": "ink_night",
+  "prompt": "Repaint this exact silk handscroll in a moonlit NIGHT lighting version of the painting. Do NOT change a single line, shape, position, angle, precise silhouettes, perspective, or the frame. Every roof and tree must match the source pixel-perfect. Retain the refined silk weave and fine gongbi brushwork. Deep rich luminous nocturnal indigo, peacock blue, dark ink malachite pines, softly glowing veils of pale blue silk mist dissolving at the edges and moonlight on the lake like fine silver thread. The imperial homecoming, hundreds of TEENY TINY warm amber specks of lantern light like distant fireflies in lines along the winding covered galleries, many lights tracing the gilded imperial palace roofs and terraces and the white stone arched bridge pavilion. Very delicate long golden slivers of reflection on the water. No garish red or solid yellow. A lyrical stillness, subtle, contemplative, fine art. No moon disc, no lettering, seals, frames, borders or vignette. Keep same proportions 16:9.",
+  "refs": [
+    "originals/scenes/ink_day.png"
+  ]
+}

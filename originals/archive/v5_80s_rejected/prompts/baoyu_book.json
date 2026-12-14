@@ -1,0 +1,70 @@
+{
+  "name": "baoyu_book",
+  "prompt": "Create one completely original cinematic portrait, standalone vertical 3:4 photograph, full native 1536×2048 pixels (2K or higher). Use the reference ONLY for the realistic analog film emulsion, grain, skin texture and palette. Do NOT reuse any person, hairstyle, set or composition. The person below is fictional and Chinese. One close film still from a long-lost masterpiece of 1980s mainland Chinese classical cinema, an intimate performance of Dream of the Red Chamber set in a late Ming noble household. This is one single full-bleed image, NO GRID. 85mm prime, chest-up medium close-up, eyes in exquisite focus, full top of hair included with just a little breathing room, textured woven silks and individual strands of black hair. Natural light actually coming from the location, photographic falloff, rich velvety darks, warm silver-halide print highlights with the finest visible 35mm grain, skin with real living fine pores and irregularities. Acutely observed, utterly beautiful, humane and natural, an unposed and unrepeatable moment. Distinct period Chinese beauty. Absolutely avoid airbrushed skin, glossy digital costume drama, beige washed-out haze, contemporary bangs, Korean beauty filters, lacquered lips, eyeliner, overdone blush, surgically pointed jaw, celebrity likeness, Qing Manchu palace hairstyles, glitter, text, borders, subtitles, graphic design or illustration. 贾宝玉. A remarkably handsome and very lovable 14 to 15 year old Chinese BOY with natural round fullness to the whole face like a full autumn moon. Broad brow, full fresh cheeks with the faint natural healthy flush of spring, short round chin and boyish jaw, strong straight ink-black eyebrows, lively kind shining eyes that crinkle with an instinctively affectionate soft smile. He's just noticed a friend almost in front of him, joy in his eyes. Clear natural bare male skin. No cosmetics at all. Silky black hair swept neatly up to a small pierced purple-gold crown with a single horizontal jade pin, behind his ears gathered in a braid. A dark pomegranate crimson brocade robe with small tone-on-tone butterfly damask and an ivory undercollar. On his chest show very clearly a TINY elegant single polished translucent dawn rose-gold jade, a plump rounded oval the shape and size of a sparrow egg, suspended from a fine red, gold, turquoise, white and indigo braided silk cord. Absolutely no lock, no shapely carved pendant, no plaque. Keep it visible in the frame. A spring courtyard in golden afternoon sunlight with a dark carved red nanmu covered walk and a branch of pink-white crabapple blossom behind him. No studio wall or curtains. Pay closest attention to the exceptional natural grace of his eyes and relaxed closed-lip smile. NO teeth. Very handsome Chinese teenage boy, BRIGHT, very expressive eyes looking almost directly toward the lens, raised on meeting his dearest friend. Full youthful cheeks but not heavy. Bold sweeping long, level and ink-black well-defined natural eyebrows, not arched female brows. A small round natural chin. Almost frontal, turn his head just 10 degrees to our left. Our shot captures fresh joy, wit, almost a tear. Please leave at least 4% space above the crown. The tiny rose-amber egg jade must be fully visible in the frame and worn HIGH on the chest.",
+  "refs": [
+    "originals/archive/v4_portraits/album1.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "baoyu_book-moon",
+      "prompt": "Create one completely original cinematic portrait, standalone vertical 3:4 photograph, full native 1536×2048 pixels (2K or higher). Use the reference ONLY for the realistic analog film emulsion, grain, skin texture and palette. Do NOT reuse any person, hairstyle, set or composition. The person below is fictional and Chinese. One close film still from a long-lost masterpiece of 1980s mainland Chinese classical cinema, an intimate performance of Dream of the Red Chamber set in a late Ming noble household. This is one single full-bleed image, NO GRID. 85mm prime, chest-up medium close-up, eyes in exquisite focus, full top of hair included with just a little breathing room, textured woven silks and individual strands of black hair. Natural light actually coming from the location, photographic falloff, rich velvety darks, warm silver-halide print highlights with the finest visible 35mm grain, skin with real living fine pores and irregularities. Acutely observed, utterly beautiful, humane and natural, an unposed and unrepeatable moment. Distinct period Chinese beauty. Absolutely avoid airbrushed skin, glossy digital costume drama, beige washed-out haze, contemporary bangs, Korean beauty filters, lacquered lips, eyeliner, overdone blush, surgically pointed jaw, celebrity likeness, Qing Manchu palace hairstyles, glitter, text, borders, subtitles, graphic design or illustration. 贾宝玉. A remarkably handsome and very lovable 14 to 15 year old Chinese BOY with natural round fullness to the whole face like a full autumn moon. Broad brow, full fresh cheeks with the faint natural healthy flush of spring, short round chin and boyish jaw, strong straight ink-black eyebrows, lively kind shining eyes that crinkle with an instinctively affectionate soft smile. He's just noticed a friend almost in front of him, joy in his eyes. Clear natural bare male skin. No cosmetics at all. Silky black hair swept neatly up to a small pierced purple-gold crown with a single horizontal jade pin, behind his ears gathered in a braid. A dark pomegranate crimson brocade robe with small tone-on-tone butterfly damask and an ivory undercollar. On his chest show very clearly a TINY elegant single polished translucent dawn rose-gold jade, a plump rounded oval the shape and size of a sparrow egg, suspended from a fine red, gold, turquoise, white and indigo braided silk cord. Absolutely no lock, no shapely carved pendant, no plaque. Keep it visible in the frame. A spring courtyard in golden afternoon sunlight with a dark carved red nanmu covered walk and a branch of pink-white crabapple blossom behind him. No studio wall or curtains. Pay closest attention to the exceptional natural grace of his eyes and relaxed closed-lip smile. NO teeth. Very handsome Chinese teenage boy, BRIGHT, very expressive eyes looking almost directly toward the lens, raised on meeting his dearest friend. Full youthful cheeks but not heavy. Bold sweeping long, level and ink-black well-defined natural eyebrows, not arched female brows. A small round natural chin. Almost frontal, turn his head just 10 degrees to our left. Our shot captures fresh joy, wit, almost a tear. Please leave at least 4% space above the crown. The tiny rose-amber egg jade must be fully visible in the frame and worn HIGH on the chest.",
+      "refs": [
+        "originals/archive/v4_portraits/album1.png"
+      ],
+      "asset": "originals/negatives/baoyu_book/face.png",
+      "sha256": "55cdc6bf1cd01f0a9c119317a3d5cef97de62cd608e98dc50ac93ea1f8823303",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baoyu_book-west",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the LEFT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/baoyu_book/west-guide.png"
+      ],
+      "asset": "originals/negatives/baoyu_book/west.png",
+      "sha256": "79df8be0567131fd1f3c80f0e6d3e0290c803d1e319c54e7a2aa36b9b02d62d8",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baoyu_book-east",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the RIGHT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/baoyu_book/east-guide.png"
+      ],
+      "asset": "originals/negatives/baoyu_book/east.png",
+      "sha256": "3d9282d5fc6cc3d876da8c5d8bb76a162f3d7bc105fbbd6b17264a1fa6c7c8cc",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baoyu_book-lower",
+      "prompt": "Horizontal photo fragment exactly 3:2. This is the LOWER PART of a fully clothed period Chinese portrait. Extend the shoulders and the existing folded brocade garments DOWN through the grey space, chest in traditional crossed robe and draped sleeves only. Do not add a head or face or hands, no changes to zoom or framing. Keep all visible cloth patterns and precise collar lines, colours and borders continued, period appropriate texture. Exactly one little pink oval sparrow-egg jade pendant on the existing braided cord. No other ornaments. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/baoyu_book/lower-guide.png"
+      ],
+      "asset": "originals/negatives/baoyu_book/lower.png",
+      "sha256": "8bfacc6b0bb1485d61376694fdacc66313644107ace7dc9690e50715277ecced",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "af89d0f86081fa9d09311838e36df41ee55f7a21f420a1fc8a1b3ef4f2071a4b"
+}

@@ -1,0 +1,12 @@
+{
+  "celadon_day": {
+    "depth": "67cc365f460158f1c4fc1860fbe46014f1b1df1e7df0a25096198a05cac47c75",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "660284984c79fffd892ea4f8bcf1000dcb83f8621e142c9f783e16b22ed1401d"
+  },
+  "celadon_night": {
+    "depth": "2854f36e920fe2d04683e18cd6de8e906ae691d6617c222a51e4169085485284",
+    "model": "Depth-Anything-V2-Small-hf",
+    "source": "4cc62cf30eb274ae56046be3da9fcf64c4fe03f479675989c5059b9e94ac7b6b"
+  }
+}

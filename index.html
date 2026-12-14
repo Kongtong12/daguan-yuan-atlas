@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>大观园 · 红楼梦游园图</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <canvas id="stage" tabindex="0" aria-label="大观园墨玉营造舆图"></canvas>
+      <svg id="lines" aria-hidden="true"></svg>
+      <div id="pins"></div>
+      <header>
+        <div id="brand"></div>
+        <nav id="actions"></nav>
+      </header>
+      <div id="reading"></div>
+      <div id="tools"></div>
+      <button
+        id="locator"
+        title="点按或拖动小图移位，回车归位"
+        aria-label="园中位置，回车归位"
+        hidden
+      >
+        <span></span>
+      </button>
+      <div id="dock"></div>
+      <div id="subtitles" aria-live="polite"></div>
+      <div id="hint"></div>
+      <div id="clouds" role="status"><span>入梦</span></div>
+      <div id="alert" role="alert" hidden></div>
+    </main>
+    <dialog id="modal"></dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

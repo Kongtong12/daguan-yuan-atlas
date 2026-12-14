@@ -1,0 +1,7 @@
+{
+  "name": "heng_1_night",
+  "prompt": "In-place film relighting from image one. Pixel-perfect locked tripod exact matching pair. Keep all geometry, facial identity, every pose, costume, position, scale and lens perfectly unchanged. Do not reframe, zoom, move the camera, or change the character's gaze. Output a single image covering the same whole frame. Change ONLY lighting, weather and time of day: Cold deep blue winter night with fresh powder snow dusting the tops of the stones and ivy. Gentle flakes in the air, dim glow seeping from around the corner of the path at the right. No other changes.\nOne immersive full-bleed horizontal 16:9 frame, highest available detail, aim 2560x1440. A remarkably beautiful live-action historical art film still, A Dream of Red Mansions, shot on location, late imperial Chinese literati taste, exquisite authenticity. Cinematography on 35mm Fuji film, carefully composed unhurried observational long take, lyrical stillness, soft directional natural light, luminous highlights, deep translucent shadows, subtle fine grain. Tangible texture, muted nuanced mineral greens, naturally aged nanmu wood with dark patina, real weathering, moist stone, optically crisp telling details. No graphic design, no titles, absolutely NO visible letters or symbols, no watermark, no border, no modern elements, no Manchu headdress, no CGI, no fantasy glow, no illustration, no overprocessed HDR.",
+  "refs": [
+    "originals/scenes/heng_1_day.png"
+  ]
+}

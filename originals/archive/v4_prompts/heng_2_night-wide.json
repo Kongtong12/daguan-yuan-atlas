@@ -1,0 +1,8 @@
+{
+  "name": "heng_2_night-wide",
+  "prompt": "RELIGHT this exact extra wide 2.40:1 photo to become MIDNIGHT in soft snow. Priority above all else: strict adherence to the first photograph, same crop down to EVERY pixel, same architectural lines, water, covered galleries on either side, stones, same height of central building, do NOT recompose, scale, zoom, pan, add foreground nor move objects. Every column must be aligned. Keep image width AND height fixed exactly as image one including the extreme sides. Fresh snow rests lightly on all roof ridges and foliage. Nighttime, deep luminous cool dark blue with silvery snow. Tiny warm amber paper lantern in the central doorway. Keep everything else identical. Lighting example ONLY from second image, ignore its crop, side strips and framing. Photorealistic. The full first picture in 2.40:1. No lettering.",
+  "refs": [
+    "originals/expansions/heng_2_day-wide.png",
+    "originals/iterations/references/heng_2_night-guide.png"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "daiyu_book",
+  "prompt": "Create one completely original cinematic portrait, standalone vertical 3:4 photograph, full native 1536×2048 pixels (2K or higher). Use the reference ONLY for the realistic analog film emulsion, grain, skin texture and palette. Do NOT reuse any person, hairstyle, set or composition. The person below is fictional and Chinese. One close film still from a long-lost masterpiece of 1980s mainland Chinese classical cinema, an intimate performance of Dream of the Red Chamber set in a late Ming noble household. This is one single full-bleed image, NO GRID. 85mm prime, chest-up medium close-up, eyes in exquisite focus, full top of hair included with just a little breathing room, textured woven silks and individual strands of black hair. Natural light actually coming from the location, photographic falloff, rich velvety darks, warm silver-halide print highlights with the finest visible 35mm grain, skin with real living fine pores and irregularities. Acutely observed, utterly beautiful, humane and natural, an unposed and unrepeatable moment. Distinct period Chinese beauty. Absolutely avoid airbrushed skin, glossy digital costume drama, beige washed-out haze, contemporary bangs, Korean beauty filters, lacquered lips, eyeliner, overdone blush, surgically pointed jaw, celebrity likeness, Qing Manchu palace hairstyles, glitter, text, borders, subtitles, graphic design or illustration. 林黛玉. A delicate girl just fourteen or fifteen. Extraordinary classical beauty with a distinctly LONG, SLENDER, spare oval face like the outline of an olive, subtly hollow cheeks, fine narrowing jaw with a natural softly rounded tip, small delicate mouth. Not chubby, not round, not a doll. Very fine, naturally long, lightly knitted brows with the curve of smoke, slightly elongated dew-filled dark eyes full of feeling, looking just to the viewer's left as if a poem has stopped her in the middle of a sentence. Reserve, proud solitude, quick intelligence, poetry in her eyes, tired tenderness. Unadorned natural black hair swept to a very simple low knot, bare ears. Very pale blue-white silk cross collar, faint blue-grey woven edge. Inside her study. Behind her, a PLAIN pale green gauze window with dappled recognizable bamboo leaves casting cool green shadows, no other decor. Cool green daylight from the left, reflected light under the eyes. No flowers or jewellery.",
+  "refs": [
+    "originals/archive/v4_portraits/album1.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "daiyu_book",
+      "prompt": "Create one completely original cinematic portrait, standalone vertical 3:4 photograph, full native 1536×2048 pixels (2K or higher). Use the reference ONLY for the realistic analog film emulsion, grain, skin texture and palette. Do NOT reuse any person, hairstyle, set or composition. The person below is fictional and Chinese. One close film still from a long-lost masterpiece of 1980s mainland Chinese classical cinema, an intimate performance of Dream of the Red Chamber set in a late Ming noble household. This is one single full-bleed image, NO GRID. 85mm prime, chest-up medium close-up, eyes in exquisite focus, full top of hair included with just a little breathing room, textured woven silks and individual strands of black hair. Natural light actually coming from the location, photographic falloff, rich velvety darks, warm silver-halide print highlights with the finest visible 35mm grain, skin with real living fine pores and irregularities. Acutely observed, utterly beautiful, humane and natural, an unposed and unrepeatable moment. Distinct period Chinese beauty. Absolutely avoid airbrushed skin, glossy digital costume drama, beige washed-out haze, contemporary bangs, Korean beauty filters, lacquered lips, eyeliner, overdone blush, surgically pointed jaw, celebrity likeness, Qing Manchu palace hairstyles, glitter, text, borders, subtitles, graphic design or illustration. 林黛玉. A delicate girl just fourteen or fifteen. Extraordinary classical beauty with a distinctly LONG, SLENDER, spare oval face like the outline of an olive, subtly hollow cheeks, fine narrowing jaw with a natural softly rounded tip, small delicate mouth. Not chubby, not round, not a doll. Very fine, naturally long, lightly knitted brows with the curve of smoke, slightly elongated dew-filled dark eyes full of feeling, looking just to the viewer's left as if a poem has stopped her in the middle of a sentence. Reserve, proud solitude, quick intelligence, poetry in her eyes, tired tenderness. Unadorned natural black hair swept to a very simple low knot, bare ears. Very pale blue-white silk cross collar, faint blue-grey woven edge. Inside her study. Behind her, a PLAIN pale green gauze window with dappled recognizable bamboo leaves casting cool green shadows, no other decor. Cool green daylight from the left, reflected light under the eyes. No flowers or jewellery.",
+      "refs": [
+        "originals/archive/v4_portraits/album1.png"
+      ],
+      "asset": "originals/negatives/daiyu_book/face.png",
+      "sha256": "8d0903833db3bd25d735bfdaf92906a3ac34526bcceedd95f7c603f66fdf4fd8",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "daiyu_book-west",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the LEFT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/daiyu_book/west-guide.png"
+      ],
+      "asset": "originals/negatives/daiyu_book/west.png",
+      "sha256": "94047553d9642f16a203f48006c2b3177c484b1edbe4e2422402a22364f10442",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "daiyu_book-east",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the RIGHT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/daiyu_book/east-guide.png"
+      ],
+      "asset": "originals/negatives/daiyu_book/east.png",
+      "sha256": "f31470bdd5eebcf416e7cf484665a6401c5297267bcd584429773e96ed3bfad2",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "daiyu_book-lower",
+      "prompt": "Horizontal photo fragment exactly 3:2. This is the LOWER PART of a fully clothed period Chinese portrait. Extend the shoulders and the existing folded brocade garments DOWN through the grey space, chest in traditional crossed robe and draped sleeves only. Do not add a head or face or hands, no changes to zoom or framing. Keep all visible cloth patterns and precise collar lines, colours and borders continued, period appropriate texture. No new jewellery or props. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/daiyu_book/lower-guide.png"
+      ],
+      "asset": "originals/negatives/daiyu_book/lower.png",
+      "sha256": "97baea6160c3d91cc4dbb4d635a7ce5843f6128b655656998937895f17898c5b",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "3820fcbb9e415a6e5d4e98b656afb6c1d3cc81448defab0ece69b43b84b269f1"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "7",
+  "prompt": "New single 3:4 vertical photograph for an original Dream of the Red Chamber character. Close upper torso portrait filling most of the frame head to chest, crown of hair within frame with a little space. The reference is an earlier draft for setting and age ONLY. Redesign her face and pose completely, a fresh individual face with characteristic, memorable bone structure, delicate classical Chinese beauty, real and unposed. 迎春 Jia Yingchun. Her lovely, distinctly broad round face is softly full with generous cheeks, lower brow resting softly over gentle eyes with downturned outer corners, shorter soft nose, full lips at rest and a round, not pointed, chin. A mild shy girl in pale soft yellow, honest, quiet. Sitting still upright and listening to a more forceful person in silence, head level and turned just slightly to our RIGHT, look straight ahead along the direction of her nose, patient and slightly uncertain, no smile. A peaceful quiet grace and gentleness. Simple domestic fine pale yellow silk with a lilac lining, an almost invisible woven pattern, understated hair. A lakeside pavilion in soft cool daylight, reed blinds and a still lily pond behind. Highest quality naturalistic live action photography, as though observed quietly in a real late Ming Jiangnan garden just after the rain. 清雅而鲜活，东方气韵，雨过初晴。 Cool clear open sky scattered through living foliage, a faint direction of sun, soft reflected warm light. Rich deep greens, restrained distinct colors, quiet negative space. Clean optical detail, moderate contrast, matte highlights rolling off softly, black hair with actual texture. No dramatic backlight, no glamour lighting or amber grading, glossy skin, HDR, bloom, special effects, painterly filter, plastic, lens flares, text, border or modern objects.  Subtle imperfections, no makeup, individual stray hairs, no ornate embellishment, no celebrity likeness. ",
+  "refs": [
+    "originals/archive/before_rain/7.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "rain_7",
+      "prompt": "New single 3:4 vertical photograph for an original Dream of the Red Chamber character. Close upper torso portrait filling most of the frame head to chest, crown of hair within frame with a little space. The reference is an earlier draft for setting and age ONLY. Redesign her face and pose completely, a fresh individual face with characteristic, memorable bone structure, delicate classical Chinese beauty, real and unposed. 迎春 Jia Yingchun. Her lovely, distinctly broad round face is softly full with generous cheeks, lower brow resting softly over gentle eyes with downturned outer corners, shorter soft nose, full lips at rest and a round, not pointed, chin. A mild shy girl in pale soft yellow, honest, quiet. Sitting still upright and listening to a more forceful person in silence, head level and turned just slightly to our RIGHT, look straight ahead along the direction of her nose, patient and slightly uncertain, no smile. A peaceful quiet grace and gentleness. Simple domestic fine pale yellow silk with a lilac lining, an almost invisible woven pattern, understated hair. A lakeside pavilion in soft cool daylight, reed blinds and a still lily pond behind. Highest quality naturalistic live action photography, as though observed quietly in a real late Ming Jiangnan garden just after the rain. 清雅而鲜活，东方气韵，雨过初晴。 Cool clear open sky scattered through living foliage, a faint direction of sun, soft reflected warm light. Rich deep greens, restrained distinct colors, quiet negative space. Clean optical detail, moderate contrast, matte highlights rolling off softly, black hair with actual texture. No dramatic backlight, no glamour lighting or amber grading, glossy skin, HDR, bloom, special effects, painterly filter, plastic, lens flares, text, border or modern objects.  Subtle imperfections, no makeup, individual stray hairs, no ornate embellishment, no celebrity likeness. ",
+      "refs": [
+        "originals/archive/before_rain/7.png"
+      ],
+      "asset": "originals/negatives/7/face.png",
+      "sha256": "8a712c0be691a1ecb3c65b0c812d45805e7614afa848e79256f1030dfeb3f2ee",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "7-west",
+      "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the LEFT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/7/west-guide.png"
+      ],
+      "asset": "originals/negatives/7/west.png",
+      "sha256": "eb2b674c50b21f7c2fbd1ba2034124b3403791d2a41bd885964ae45300570e51",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "7-east",
+      "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the RIGHT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/7/east-guide.png"
+      ],
+      "asset": "originals/negatives/7/east.png",
+      "sha256": "d0c773411fdfb8602f2f68fd4960c4398d3cc64b2858528003c937d2aa20919a",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "7-lower",
+      "prompt": "Horizontal 3:2 fragment from the middle to the bottom of a Chinese costume portrait. Complete ONLY the bottom, cloth and natural drape over torso. No new hands. No face in this crop, no other figures. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/7/lower-guide.png"
+      ],
+      "asset": "originals/negatives/7/lower.png",
+      "sha256": "a1c5a7ea02e3c8860a8f0f13090342567e6c2beb101fc35b37b376c105c3889c",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "5de3e61aa908935627b30db9d6570835b6e58a13230c6e21980ea50f3ce18c47"
+}

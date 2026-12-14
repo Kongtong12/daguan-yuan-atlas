@@ -1,0 +1,70 @@
+{
+  "name": "4",
+  "prompt": "Vertical 3:4 original photograph. Very specific change of pose on this same beautiful young Chinese lady. Turn her entire head about 30 degrees toward our left, point her nose in the very same direction as where she looks, toward a friend who has just spoken a brilliant line. Open, clear, bright intelligent eyes looking levelly straight ahead toward her friend, mid-distance. No looking out of corners of eyes. Her lips are just barely parted in a hint of a bright smile as she is about to respond. Keep a long elegant egg shaped face, calmly confident upright neck and open shoulders. Preserve costume, setting, white jade hair stick, golden olive green damask, expression of lively intelligence. Highest quality naturalistic live action photography, as though observed quietly in a real late Ming Jiangnan garden just after the rain. 清雅而鲜活，东方气韵，雨过初晴。 Cool clear open sky scattered through living foliage, a faint direction of sun, soft reflected warm light. Rich deep greens, restrained distinct colors, quiet negative space. Clean optical detail, moderate contrast, matte highlights rolling off softly, black hair with actual texture. No dramatic backlight, no glamour lighting or amber grading, glossy skin, HDR, bloom, special effects, painterly filter, plastic, lens flares, text, border or modern objects. ",
+  "refs": [
+    "originals/archive/before_rain/4-first.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "rain_4b",
+      "prompt": "Vertical 3:4 original photograph. Very specific change of pose on this same beautiful young Chinese lady. Turn her entire head about 30 degrees toward our left, point her nose in the very same direction as where she looks, toward a friend who has just spoken a brilliant line. Open, clear, bright intelligent eyes looking levelly straight ahead toward her friend, mid-distance. No looking out of corners of eyes. Her lips are just barely parted in a hint of a bright smile as she is about to respond. Keep a long elegant egg shaped face, calmly confident upright neck and open shoulders. Preserve costume, setting, white jade hair stick, golden olive green damask, expression of lively intelligence. Highest quality naturalistic live action photography, as though observed quietly in a real late Ming Jiangnan garden just after the rain. 清雅而鲜活，东方气韵，雨过初晴。 Cool clear open sky scattered through living foliage, a faint direction of sun, soft reflected warm light. Rich deep greens, restrained distinct colors, quiet negative space. Clean optical detail, moderate contrast, matte highlights rolling off softly, black hair with actual texture. No dramatic backlight, no glamour lighting or amber grading, glossy skin, HDR, bloom, special effects, painterly filter, plastic, lens flares, text, border or modern objects. ",
+      "refs": [
+        "originals/archive/before_rain/4-first.png"
+      ],
+      "asset": "originals/negatives/4/face.png",
+      "sha256": "5345ec2d432ff4fdc297a7c54d78db53354913677e0bef50c2ea74aa0f38d249",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "4-west",
+      "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the LEFT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/4/west-guide.png"
+      ],
+      "asset": "originals/negatives/4/west.png",
+      "sha256": "df430dc6affd4d05fd1bb50dded78f2276b07f57e6ec39554e1fa9fd485a8f12",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "4-east",
+      "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the RIGHT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/4/east-guide.png"
+      ],
+      "asset": "originals/negatives/4/east.png",
+      "sha256": "4f704d96e7d94873f1abfa72748a78354b27e7604c01da15d5b0ddcc5ad914c6",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "4-lower",
+      "prompt": "Horizontal 3:2 fragment from the middle to the bottom of a Chinese costume portrait. Complete ONLY the bottom, cloth and natural drape over torso. No new hands. No face in this crop, no other figures. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+      "refs": [
+        "originals/negatives/4/lower-guide.png"
+      ],
+      "asset": "originals/negatives/4/lower.png",
+      "sha256": "670c7ec9f7a82b564cae2fe9a0a5031b3d8bfc2fffee5a4d9e2169dd33ee4646",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "33b7255260a483fd160cfc99cc371f48f6a82e67e1bf8ed121e2b38d9bf585c8"
+}

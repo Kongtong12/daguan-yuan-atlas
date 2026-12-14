@@ -1,0 +1,7 @@
+{
+  "name": "heng_2_day-wide",
+  "prompt": "OUTPAINT precisely, horizontal 2.40:1 ultra-wide photograph to all four edges. The two flat grey side strips of reference 1 must BOTH be filled completely with an invisible CONTINUATION of this traditional Chinese garden. Preserve source pixels of central 74 percent at same location, NO zoom, no recomposition, center of original photograph aligns with center of full output, entire top of sky and bottom of paving remain. Fill full width only by extending the photograph left and right. Do not add frames or gray lines. Continue all lines at the same vanishing points, same light, lens, scale and textures, painstakingly realistic detail. No figures no text. Continue both walls of the side galleries to reveal fresh foliage and herbs under the cascades of vines. Ancient ornamental rock formation almost hidden on the left, and a dark side lattice gallery on the right. Match this poetic, softly sunlit beautiful daylight.",
+  "refs": [
+    "originals/iterations/references/heng_2_day-guide.png"
+  ]
+}

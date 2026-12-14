@@ -1,0 +1,249 @@
+{
+  "daiyu_book": {
+    "frames": 96,
+    "pixels": [
+      768,
+      960
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "bae8163ece5cac0ad78779c5c3fd5838ee12e87457f54eef19e2aca4185b678b",
+    "median_delta": 0.2521,
+    "p95_delta": 0.5944,
+    "largest_delta": 0.7003,
+    "seam_delta": 0.86,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "baoyu_book": {
+    "frames": 96,
+    "pixels": [
+      768,
+      960
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "ccf20222b02352de500f081f5d407fae37ddc009a06751134852a36cb3b95e65",
+    "median_delta": 0.2842,
+    "p95_delta": 0.6267,
+    "largest_delta": 0.748,
+    "seam_delta": 0.8707,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "baochai_book": {
+    "frames": 96,
+    "pixels": [
+      768,
+      960
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "c1be2c18b7489ab89ec25d9fbe409eb24b361171ba776e20314add44e2f8bebe",
+    "median_delta": 0.2939,
+    "p95_delta": 0.6219,
+    "largest_delta": 0.7247,
+    "seam_delta": 0.9065,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "3": {
+    "frames": 96,
+    "pixels": [
+      456,
+      550
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "d043f395a30e15c8755de15f42241c83d177c8d05f447dac463244fdbb2e9eaa",
+    "median_delta": 0.3107,
+    "p95_delta": 0.6671,
+    "largest_delta": 0.8742,
+    "seam_delta": 0.9697,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "4": {
+    "frames": 96,
+    "pixels": [
+      456,
+      550
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "11ce6c6582e5fa857467198ab74b76d9583552f046a1cd4adc9d1a8ed7e05248",
+    "median_delta": 0.257,
+    "p95_delta": 0.5995,
+    "largest_delta": 0.8191,
+    "seam_delta": 0.926,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "5": {
+    "frames": 96,
+    "pixels": [
+      456,
+      550
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "759510815c6f78be1ca58a6bb4f9a036abd61f69a898af1a6ab939762f5281dc",
+    "median_delta": 0.2904,
+    "p95_delta": 0.6348,
+    "largest_delta": 0.8619,
+    "seam_delta": 0.9441,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "6": {
+    "frames": 96,
+    "pixels": [
+      456,
+      550
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "22c46ac0dc0da382bb264615a2e71b690b7a7e3f9e79c0946cf9a9b3c8221011",
+    "median_delta": 0.2648,
+    "p95_delta": 0.5853,
+    "largest_delta": 0.8142,
+    "seam_delta": 0.8783,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "7": {
+    "frames": 96,
+    "pixels": [
+      456,
+      550
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "3e196ecbdea15d37a5207b36b8914b7460f9212555e7a39a819d0ea053602f0e",
+    "median_delta": 0.2797,
+    "p95_delta": 0.601,
+    "largest_delta": 0.7972,
+    "seam_delta": 0.8833,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "8": {
+    "frames": 96,
+    "pixels": [
+      456,
+      550
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "442fbad57f4c7fbbd53a44b032ed04dff07d19065c686b8cf60ca9d513f99420",
+    "median_delta": 0.2272,
+    "p95_delta": 0.6406,
+    "largest_delta": 0.6887,
+    "seam_delta": 0.8069,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "9": {
+    "frames": 96,
+    "pixels": [
+      550,
+      690
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "286db45d4de274c258d0e5702576cd21be0e1b3cd7cfb32e63d28165b6708648",
+    "median_delta": 0.235,
+    "p95_delta": 0.5726,
+    "largest_delta": 0.6571,
+    "seam_delta": 0.9347,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "10": {
+    "frames": 96,
+    "pixels": [
+      550,
+      690
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "bc6b2a32f350ec2dddafba749ff3884ed4fe2c06faacaaa36427e123285da3f0",
+    "median_delta": 0.2625,
+    "p95_delta": 0.5754,
+    "largest_delta": 0.759,
+    "seam_delta": 0.8618,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "11": {
+    "frames": 96,
+    "pixels": [
+      550,
+      690
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "e371cd0c19fe5b2a058d6c910a7f832590536f5f94eaee29ca6739aa6ee4b93d",
+    "median_delta": 0.2963,
+    "p95_delta": 0.7229,
+    "largest_delta": 0.8274,
+    "seam_delta": 0.9764,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  },
+  "12": {
+    "frames": 96,
+    "pixels": [
+      550,
+      690
+    ],
+    "fps": 24,
+    "duration": 4.0,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "456360adbce7e5beebc596ec7e86df1e9d7f8db24960b4d33c643da166ddeab3",
+    "median_delta": 0.2098,
+    "p95_delta": 0.4971,
+    "largest_delta": 0.6471,
+    "seam_delta": 0.8463,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.79166667,setsar=1,format=yuv420p[out]"
+  }
+}

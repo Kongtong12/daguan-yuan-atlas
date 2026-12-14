@@ -1,0 +1,31 @@
+{
+  "name": "baochai_book",
+  "prompt": "Edit this single portrait in place. Keep the exact size and position of EVERYTHING and make only three tiny local retouches. The big white blossoms and pearls on her bun on image LEFT are replaced with a single simple polished ivory white jade hairpin. Remove the little dangling ornaments on the right of the hair. Remove the long drop earring completely, restoring a few authentic fine black strands in its place. Keep identical black hair silhouette. All other pixels must remain EXACTLY as they are, especially face, eyes, luminous backlighting, hair texture, skin tone, gold necklace and lock, open book, the dress and background. No crop, no zoom. A seamless realistic contemporary poetic Chinese art film portrait with shimmering natural sunlight. Same vertical aspect ratio 4:5.",
+  "refs": [
+    "originals/archive/portraits/baochai_book.png",
+    "originals/iterations/baochai-retouch.png"
+  ],
+  "areas": [
+    [
+      138,
+      18,
+      413,
+      345,
+      22
+    ],
+    [
+      690,
+      72,
+      915,
+      249,
+      22
+    ],
+    [
+      344,
+      589,
+      429,
+      776,
+      12
+    ]
+  ]
+}

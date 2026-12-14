@@ -1,0 +1,7 @@
+{
+  "name": "yi_4_night",
+  "prompt": "Make an absolutely pixel-aligned NIGHT lighting pass for this photograph. It is essential that subject, expression, gaze, pose, architecture, setting and every object and edge are identical to the input, at the exact SAME X and Y coordinates. Do not crop, shift, zoom or restyle. Change only the light. Luminous silver-blue night with amber highlights like the most beautiful poetic Chinese art cinema, exquisite crisp detail retained in shadows. The pair of red candles are now lit, and the soft honey glow from lanterns out of frame reflects gently from the mirror, illuminating his face, his reflected back and crabapple flowers. Keep the same frame 16:9 landscape. No text, no extra people, no overlays.",
+  "refs": [
+    "originals/scenes/yi_4_day.png"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "baochai_book",
+  "prompt": "Edit the FIRST portrait in place, retaining her beautiful eyes and natural eyelids, same age, soft genuine intelligence, gleaming hair and same simple honey silk jacket, same cool white wall with slender branch shadows. Xue Baochai, the other great beauty from the Dream of Red Mansions, 15-16. Make her face distinctively round, not oval: the lower half of her facial contour WIDER, cheeks fuller, naturally youthful generous rounded jaw, soft flesh at the angle of her jaw, NO V-line chin. Nudge gaze toward the lens a little. Tiny glint of the fine gold necklace ONLY at base of throat. NO EARRINGS, NO HAIR ORNAMENTS, no makeup. The new cheeks must be luminously beautiful and refined and her large clear eyes like the kernels of ripe apricots. Natural East Asian facial anatomy. Preserve the grain and textured skin of a 1980s Chinese art film. No change to background. One portrait 3:4.",
+  "refs": [
+    "originals/iterations/baochai-first.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "baochai_book-pearl",
+      "prompt": "Edit the FIRST portrait in place, retaining her beautiful eyes and natural eyelids, same age, soft genuine intelligence, gleaming hair and same simple honey silk jacket, same cool white wall with slender branch shadows. Xue Baochai, the other great beauty from the Dream of Red Mansions, 15-16. Make her face distinctively round, not oval: the lower half of her facial contour WIDER, cheeks fuller, naturally youthful generous rounded jaw, soft flesh at the angle of her jaw, NO V-line chin. Nudge gaze toward the lens a little. Tiny glint of the fine gold necklace ONLY at base of throat. NO EARRINGS, NO HAIR ORNAMENTS, no makeup. The new cheeks must be luminously beautiful and refined and her large clear eyes like the kernels of ripe apricots. Natural East Asian facial anatomy. Preserve the grain and textured skin of a 1980s Chinese art film. No change to background. One portrait 3:4.",
+      "refs": [
+        "originals/iterations/baochai-first.png"
+      ],
+      "asset": "originals/negatives/baochai_book/face.png",
+      "sha256": "f66c6d7ff9ae5b52fe529d0db632f59b405367ee0c57f5a7174db81d36d7a26a",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baochai_book-west",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the LEFT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/baochai_book/west-guide.png"
+      ],
+      "asset": "originals/negatives/baochai_book/west.png",
+      "sha256": "c3cd9d758bb42c5db2cd83784ccf1d075e4b7ab1c5c5de11f49839f9865a4680",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baochai_book-east",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the RIGHT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/baochai_book/east-guide.png"
+      ],
+      "asset": "originals/negatives/baochai_book/east.png",
+      "sha256": "06d5989ea9a6f3f9f5a152fe723cc220b405362fb62eb68d5f2689af177cf255",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "baochai_book-lower",
+      "prompt": "Horizontal photo fragment exactly 3:2. This is the LOWER PART of a fully clothed period Chinese portrait. Extend the shoulders and the existing folded brocade garments DOWN through the grey space, chest in traditional crossed robe and draped sleeves only. Do not add a head or face or hands, no changes to zoom or framing. Keep all visible cloth patterns and precise collar lines, colours and borders continued, period appropriate texture. No new jewellery or props. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/baochai_book/lower-guide.png"
+      ],
+      "asset": "originals/negatives/baochai_book/lower.png",
+      "sha256": "4ca653843d52b55acb4368ca6c5df99107e7e14078043fe38cd3308298024645",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "ee5935c5e65c36a1f4693bba62648aeacadab15d36937716cb41792dfb43b48a"
+}

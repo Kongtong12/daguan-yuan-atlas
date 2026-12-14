@@ -1,0 +1,32 @@
+{
+  "name": "daguan-yuan",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:tour": "node tests/walk.mjs && node tests/objects.mjs && node tests/audio.mjs && node tests/cinema.mjs",
+    "test:media": "node tests/media.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "format": "prettier --write src tools tests public/ferry.js public/ferry.html index.html package.json",
+    "format:check": "prettier --check src tools tests public/ferry.js public/ferry.html index.html package.json",
+    "test:sharpness": "node tests/sharpness.mjs",
+    "test:labels": "node tests/label-proof.mjs && node tests/survey.mjs && node tests/motion.mjs && node tests/plaques.mjs",
+    "test:rain": "node tests/rain.mjs",
+    "volume": "node tools/volume.mjs",
+    "test:proofs": "node tests/proofs.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-serif-sc": "5.3.1"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/linux-x64": "4.1.0",
+    "@fontsource/ma-shan-zheng": "5.3.2",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "prettier": "3.10.2",
+    "sharp": "0.35.6"
+  }
+}

@@ -1,0 +1,207 @@
+[
+  {
+    "integrity": {
+      "face": {
+        "left": 238,
+        "top": 287,
+        "width": 640,
+        "height": 630,
+        "sha256": "68bea4e1b460fcc048fda361d3ffda36bbf93b16dabf6d83a9af9d1b1a8e8b2d"
+      }
+    },
+    "key": "daiyu_book",
+    "name": "林黛玉",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "df15aa6493a1d394604a50868e5887ebeb0088a47bedad39d837f912af4d300d",
+    "nativeCentre": {
+      "left": 243,
+      "top": 166,
+      "width": 1050,
+      "height": 1330
+    }
+  },
+  {
+    "integrity": {},
+    "key": "baoyu_book",
+    "name": "贾宝玉",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "54cb148b10a5adcc6526be04968b92aa0317b94ba8d5224f72df1810f13d55cb",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {
+      "face": {
+        "left": 430,
+        "top": 298,
+        "width": 420,
+        "height": 540,
+        "sha256": "b2998d51e8bdd6e06ace3d99e931dfd85aca0453bc71983a1e2391090668d364"
+      },
+      "lock": {
+        "left": 480,
+        "top": 960,
+        "width": 360,
+        "height": 402,
+        "sha256": "66d0b898a76e2724c355522450a471fd0a3f6e01e3c862ec7839d82da7455ade"
+      }
+    },
+    "key": "baochai_book",
+    "name": "薛宝钗",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "0f745d79091cb2e008d8a1bdd60a0e89f2dc9d6038f7a198ba12fbea3ab36d6a",
+    "nativeCentre": {
+      "left": 243,
+      "top": 166,
+      "width": 1050,
+      "height": 1330
+    }
+  },
+  {
+    "integrity": {},
+    "key": "3",
+    "name": "贾元春",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "b704bef7fa02e0e663829ed74a55287bbbc2fa0e82ad6aa928e4583cbaafd9f6",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "4",
+    "name": "贾探春",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "33b7255260a483fd160cfc99cc371f48f6a82e67e1bf8ed121e2b38d9bf585c8",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "5",
+    "name": "史湘云",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "b10d84ac4fca4ce1196cc92f3a1c3725cc4c37437117a843264bdb637310387e",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "6",
+    "name": "妙玉",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "566343c98e9541383d86552679972207a5a9914237aaec92868c0512788fa785",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "7",
+    "name": "贾迎春",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "5de3e61aa908935627b30db9d6570835b6e58a13230c6e21980ea50f3ce18c47",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "8",
+    "name": "贾惜春",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "0a0793abcb3a28df0b398890f40e102abf64d70a7727a4e66410d0ecdb1c5c78",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "9",
+    "name": "王熙凤",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "d457cb4077a7f925a41179180506bdb8ce456d31c63ab30d1f7948ab797f62cc",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "10",
+    "name": "巧姐",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "377af2107206bdf91d1ee852a7b1cab337ef7ee740de41fe7266d01a67351207",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "11",
+    "name": "李纨",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "12141f1f55298cdd644fac01915c932ef3854dde3d77ec87816f75b04757e538",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  },
+  {
+    "integrity": {},
+    "key": "12",
+    "name": "秦可卿",
+    "width": 1536,
+    "height": 2048,
+    "sha256": "66e881db9c7dafe3eb04a38243bdfcf29f29a86b3f882a41f21de3ed78f2c083",
+    "nativeCentre": {
+      "left": 261,
+      "top": 166,
+      "width": 1014,
+      "height": 1376
+    }
+  }
+]

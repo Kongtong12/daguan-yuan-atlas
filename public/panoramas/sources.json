@@ -1,0 +1,542 @@
+{
+  "xiao_2_day": {
+    "tracks": 8101,
+    "inliers": 7073,
+    "median": 0.91,
+    "matrix": [
+      [
+        0.999814,
+        -8.5e-05,
+        0.476603
+      ],
+      [
+        8.5e-05,
+        0.999814,
+        0.166668
+      ]
+    ],
+    "source": "1b6995a33189d6b00417b9414dab0c1ea46787ffba788cb8d7091b9622956927",
+    "expansion": "7234940cf6a75f09bbbc33fb61edd9383f6f75f049cf2be0fe02acffc4a069f6",
+    "output": "6449a48a6e00f1ade251bbf59442fe68f3c3008a3214f00da5d34261723c92db",
+    "unmodified_core_width": 2272
+  },
+  "xiao_2_night": {
+    "tracks": 8278,
+    "inliers": 5632,
+    "median": 1.61,
+    "matrix": [
+      [
+        0.997891,
+        0.00056,
+        2.082245
+      ],
+      [
+        -0.00056,
+        0.997891,
+        0.216766
+      ]
+    ],
+    "source": "7f3bab32516a5461fa40c0390980b61b7559f2de63261ffc818731fa6146ef54",
+    "expansion": "4b7a44ccbe17339ff1b473482bfb37467c4c82f6c915af002dc146746a8d6e27",
+    "output": "5a7975a332497bc88eb194da4d0468fbc9cfab7ff3cc442b36a67e23189f71c6",
+    "unmodified_core_width": 2272,
+    "registration": {
+      "tracks": 4586,
+      "inliers": 3950,
+      "median": 0.58,
+      "matrix": [
+        [
+          1.000457,
+          -0.000332,
+          -0.196276
+        ],
+        [
+          0.000332,
+          1.000457,
+          -0.119099
+        ]
+      ]
+    }
+  },
+  "yi_2_day": {
+    "tracks": 8392,
+    "inliers": 7291,
+    "median": 1.01,
+    "matrix": [
+      [
+        0.999161,
+        -3.8e-05,
+        0.608596
+      ],
+      [
+        3.8e-05,
+        0.999161,
+        0.554226
+      ]
+    ],
+    "source": "af538bc7e6cd02d6403b09bd4f7dac765e88a17ad19bab68ecc9b0fc4a5b420e",
+    "expansion": "5e40e0bdfb549a4b744e7279eb1b629bb6a418cedccd55193cc75ec9516bdc0d",
+    "output": "5f256bbdee81a8c7b27dc2e63ba83cd9314e85cd9b48e97e45153c68d8d5cc3b",
+    "unmodified_core_width": 2272
+  },
+  "yi_2_night": {
+    "tracks": 8158,
+    "inliers": 5139,
+    "median": 1.72,
+    "matrix": [
+      [
+        0.998302,
+        0.000414,
+        3.978062
+      ],
+      [
+        -0.000414,
+        0.998302,
+        -1.598607
+      ]
+    ],
+    "source": "ba9e326754d2fc266f4fae5dbc3e83ab14d94949441cdd29e0cac47745c5d7cf",
+    "expansion": "6ab1b7902e19536788a22cb8ae3c66a033a01fbfb9e78bead5629a7874887ea5",
+    "output": "07e3728024369a5df18dc00d940f0523f2672238b7c9847774b31e2915ec7b3e",
+    "unmodified_core_width": 2272,
+    "registration": {
+      "tracks": 4685,
+      "inliers": 4565,
+      "median": 0.62,
+      "matrix": [
+        [
+          1.000712,
+          -0.000422,
+          -1.076667
+        ],
+        [
+          0.000422,
+          1.000712,
+          -0.332793
+        ]
+      ]
+    }
+  },
+  "heng_2_day": {
+    "tracks": 8693,
+    "inliers": 7348,
+    "median": 0.98,
+    "matrix": [
+      [
+        0.998466,
+        0.000507,
+        2.883392
+      ],
+      [
+        -0.000507,
+        0.998466,
+        1.044947
+      ]
+    ],
+    "source": "028568118135595982fd56cb40bd9d5b91edf7b0cb6777bff03f6a6721c34482",
+    "expansion": "7fffa2095a3cfd15d955108c4027f2544daaa6e8fcbae96e0bcc544b3fa56942",
+    "output": "f49223fdb5276237f862ef5256487788f627123dcf7e4c919152e82dced38177",
+    "unmodified_core_width": 2272
+  },
+  "heng_2_night": {
+    "tracks": 8310,
+    "inliers": 6264,
+    "median": 1.18,
+    "matrix": [
+      [
+        0.999924,
+        7.2e-05,
+        -0.293524
+      ],
+      [
+        -7.2e-05,
+        0.999924,
+        0.087049
+      ]
+    ],
+    "initial": {
+      "tracks": 8046,
+      "inliers": 3007,
+      "median": 2.99,
+      "matrix": [
+        [
+          1.001222,
+          -0.000894,
+          1.913403
+        ],
+        [
+          0.000894,
+          1.001222,
+          -7.325761
+        ]
+      ]
+    },
+    "source": "2cd52b3ee73120f09679eacf96a3ffdfac95065dcc13eced76eda5d8f2a615d8",
+    "expansion": "feeb196cdc928fbdbe17f76abf3cc2e6e51907f7dc372a274b5110cdbaced2ef",
+    "output": "e33273eb60f138be65345a814ccebe141a9a197f0671d7ceeb1f54e7c8f8597e",
+    "unmodified_core_width": 2272,
+    "registration": {
+      "tracks": 5240,
+      "inliers": 4559,
+      "median": 0.45,
+      "matrix": [
+        [
+          0.999727,
+          -8.8e-05,
+          -0.356272
+        ],
+        [
+          8.8e-05,
+          0.999727,
+          0.257904
+        ]
+      ]
+    }
+  },
+  "qinfang_day": {
+    "tracks": 8684,
+    "inliers": 7892,
+    "median": 0.9,
+    "matrix": [
+      [
+        0.998199,
+        -0.000125,
+        1.144798
+      ],
+      [
+        0.000125,
+        0.998199,
+        -0.359833
+      ]
+    ],
+    "source": "a293f647ef6c285c9e0860578ef8de0fa42ba5cfae850342d6a678f7611aa3e2",
+    "expansion": "c52c00ef7d3616179a133606cd17d7f8dac587e51dceefd645a9a0dce7dffbed",
+    "output": "cdd81898fe7e79623bbfa439412495602f51937fce2d93ebea3b23d9f6f11dd6",
+    "unmodified_core_width": 2272
+  },
+  "qinfang_night": {
+    "tracks": 8349,
+    "inliers": 7497,
+    "median": 0.89,
+    "matrix": [
+      [
+        1.000019,
+        2.6e-05,
+        0.090839
+      ],
+      [
+        -2.6e-05,
+        1.000019,
+        0.02296
+      ]
+    ],
+    "initial": {
+      "tracks": 8104,
+      "inliers": 5074,
+      "median": 1.99,
+      "matrix": [
+        [
+          0.997133,
+          0.000677,
+          -19.429161
+        ],
+        [
+          -0.000677,
+          0.997133,
+          -0.131369
+        ]
+      ]
+    },
+    "source": "b3033c3c611e91d46987d335c9cfc8d00668599a59ae93f3eeee8455eff24cff",
+    "expansion": "3fd6370bd79eaf59517d25a9c933896b2a15172379e37fa0e4405304477b4574",
+    "output": "317199da4c2c38d04cac7616aa0da088b1526354c3a460f32ee4fefc36b1e1eb",
+    "unmodified_core_width": 2272,
+    "registration": {
+      "tracks": 4654,
+      "inliers": 3685,
+      "median": 0.61,
+      "matrix": [
+        [
+          0.999177,
+          -0.000165,
+          0.480272
+        ],
+        [
+          0.000165,
+          0.999177,
+          0.398303
+        ]
+      ]
+    }
+  },
+  "daguan_day": {
+    "tracks": 8030,
+    "inliers": 6592,
+    "median": 1.06,
+    "matrix": [
+      [
+        0.999937,
+        -3.9e-05,
+        -0.23711
+      ],
+      [
+        3.9e-05,
+        0.999937,
+        0.07599
+      ]
+    ],
+    "source": "17161c0e394f06426e43501edd5ee43f5da9557f72fabac90776366e1a4509d0",
+    "expansion": "411a5ab26f1f6e07c7fbc38917b7038d41cec29a0420097c88d9ed4bf30466f1",
+    "output": "0932819b30ba68930f19fc3299a7bf3593af406fb08309977c5952bcd58626fe",
+    "unmodified_core_width": 2272
+  },
+  "daguan_night": {
+    "tracks": 7907,
+    "inliers": 6226,
+    "median": 1.26,
+    "matrix": [
+      [
+        0.999756,
+        0.000211,
+        -0.00445
+      ],
+      [
+        -0.000211,
+        0.999756,
+        0.456369
+      ]
+    ],
+    "initial": {
+      "tracks": 7868,
+      "inliers": 1334,
+      "median": 7.92,
+      "matrix": [
+        [
+          0.983662,
+          0.001507,
+          18.276211
+        ],
+        [
+          -0.001507,
+          0.983662,
+          0.605943
+        ]
+      ]
+    },
+    "source": "7f7efb55c449eeb1348011acd62c985b100bb5682de4e966324893fc94c07c12",
+    "expansion": "7544ca7cf219116f49819eea17cb30ee99df67340257a50722c17bcba5c45c2c",
+    "output": "c7a269c14f8de638587b9fd24e221564a58249e04f90590ef4dbe4d36f6af218",
+    "unmodified_core_width": 2272,
+    "registration": {
+      "tracks": 3783,
+      "inliers": 2800,
+      "median": 0.58,
+      "matrix": [
+        [
+          1.001182,
+          -0.000302,
+          -1.060004
+        ],
+        [
+          0.000302,
+          1.001182,
+          -0.256728
+        ]
+      ]
+    }
+  },
+  "qiushuang_day": {
+    "tracks": 7864,
+    "inliers": 6457,
+    "median": 1.01,
+    "matrix": [
+      [
+        1.000466,
+        -0.000296,
+        -0.581914
+      ],
+      [
+        0.000296,
+        1.000466,
+        -0.658959
+      ]
+    ],
+    "source": "873d145d94e3f75e14951118b7634a6bda565b53d1375c8f9ebb232b32952460",
+    "expansion": "310e2546d7803506af4797c7a9a1b383e0f3eaec133ce480ed27003ad4f6b290",
+    "output": "90a0024f0804ce37b39f804bac21319a59511e6b58a27f15ac52a2313795f853",
+    "unmodified_core_width": 2272
+  },
+  "qiushuang_night": {
+    "tracks": 7791,
+    "inliers": 6787,
+    "median": 0.94,
+    "matrix": [
+      [
+        0.999907,
+        0.000184,
+        0.092349
+      ],
+      [
+        -0.000184,
+        0.999907,
+        0.318052
+      ]
+    ],
+    "initial": {
+      "tracks": 7756,
+      "inliers": 2629,
+      "median": 3.5,
+      "matrix": [
+        [
+          1.004858,
+          -0.000736,
+          -5.781455
+        ],
+        [
+          0.000736,
+          1.004858,
+          -2.117588
+        ]
+      ]
+    },
+    "source": "938831352fe00eb427449318082b4217ce96af94cc76051e45e0aee7d6442ce0",
+    "expansion": "759312efcee19a958df80bb39badff803b1249037a246cfc86f45504146bc623",
+    "output": "7d8cbb5d469218c981911c280fa4a20827415407f40f67ff0f00fb998b3370d3",
+    "unmodified_core_width": 2272,
+    "registration": {
+      "tracks": 3408,
+      "inliers": 2861,
+      "median": 0.62,
+      "matrix": [
+        [
+          0.999377,
+          0.000144,
+          0.02672
+        ],
+        [
+          -0.000144,
+          0.999377,
+          0.30835
+        ]
+      ]
+    }
+  },
+  "ouxiang_day": {
+    "tracks": 8027,
+    "inliers": 6930,
+    "median": 1.0,
+    "matrix": [
+      [
+        0.999188,
+        4.2e-05,
+        2.2471
+      ],
+      [
+        -4.2e-05,
+        0.999188,
+        -1.117787
+      ]
+    ],
+    "source": "b60b1b7984ee2695d06d1eb4b15ca030f1545b4d9b13b120f80a9aa8ac6b5023",
+    "expansion": "6132ec59b0c0d4f784137e54b80f66bb05e204463cc430ac7d0f697a1eb36cf8",
+    "output": "35ed0d098739fb9a4224f9adc89cee8b7306c2e2d22a6408fd0ddf88b1704131",
+    "unmodified_core_width": 2272
+  },
+  "ouxiang_night": {
+    "tracks": 7712,
+    "inliers": 4750,
+    "median": 1.79,
+    "matrix": [
+      [
+        0.994211,
+        0.000435,
+        6.019853
+      ],
+      [
+        -0.000435,
+        0.994211,
+        -1.650438
+      ]
+    ],
+    "source": "ecfa85031324ed1fa7ecfb34b10d835afb6c1332f824e90883b1052843ad6e16",
+    "expansion": "8109da2eec1e5e0045fb9cf2acab8b731cf1d2e2faa2a98b092841e3e609d48f",
+    "output": "51bc623741e76cfcbafbaa931d8a8bb7f2be33d30d0a703c0607cf50f4734390",
+    "unmodified_core_width": 2272,
+    "registration": {
+      "tracks": 4275,
+      "inliers": 3513,
+      "median": 0.39,
+      "matrix": [
+        [
+          1.000635,
+          0.000117,
+          -0.95963
+        ],
+        [
+          -0.000117,
+          1.000635,
+          0.188107
+        ]
+      ]
+    }
+  },
+  "daoxiang_day": {
+    "tracks": 8838,
+    "inliers": 8122,
+    "median": 0.82,
+    "matrix": [
+      [
+        0.998426,
+        -3.2e-05,
+        -0.062583
+      ],
+      [
+        3.2e-05,
+        0.998426,
+        -0.011262
+      ]
+    ],
+    "source": "30cd497166235b0f1920386e35b3018cbbd219acad9e89b76e8589d578e755c8",
+    "expansion": "187378b7eab51425ade64cb0cdbf88a5ea2f79a9a517d6122c9204ba4068587f",
+    "output": "1c047090b875e0fccf8dac3c88801e7e4ed65b89271f81cf33fe24861d8bf7cb",
+    "unmodified_core_width": 2272
+  },
+  "daoxiang_night": {
+    "tracks": 6590,
+    "inliers": 3682,
+    "median": 1.8,
+    "matrix": [
+      [
+        0.976525,
+        -0.000133,
+        1.142755
+      ],
+      [
+        0.000133,
+        0.976525,
+        -2.597509
+      ]
+    ],
+    "source": "9c7644040850f6781282c284c4c9828b14155ae7b5ca8e2b0e56fb3bb586565e",
+    "expansion": "eef9c79565e7b152d91419a9db216a768ca9934c1f31cd9a35f1c5eab4afc966",
+    "output": "c53e991fb2f292062aba26dfea1338afd8ccedb79fa30cd63317aa8d1980dd02",
+    "unmodified_core_width": 2272,
+    "registration": {
+      "tracks": 4957,
+      "inliers": 3761,
+      "median": 0.32,
+      "matrix": [
+        [
+          1.000435,
+          -2.7e-05,
+          -0.713767
+        ],
+        [
+          2.7e-05,
+          1.000435,
+          0.051816
+        ]
+      ]
+    }
+  }
+}

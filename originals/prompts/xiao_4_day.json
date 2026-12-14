@@ -1,0 +1,8 @@
+{
+  "name": "xiao_4_day",
+  "prompt": "Single horizontal 16:9 photograph. The first reference identifies Lin Daiyu: preserve her exact delicate face, young features, hairstyle and age. Rephotograph image 2, preserve its exact framing, dimensions, all objects and positioning including qin, lamp, wrists and book. Highest quality naturalistic live action photography, as though observed quietly in a real late Ming Jiangnan garden just after the rain. 清雅而鲜活，东方气韵，雨过初晴。 Cool clear open sky scattered through living foliage, a faint direction of sun, soft reflected warm light. Rich deep greens, restrained distinct colors, quiet negative space. Clean optical detail, moderate contrast, matte highlights rolling off softly, black hair with actual texture. No dramatic backlight, no glamour lighting or amber grading, glossy skin, HDR, bloom, special effects, painterly filter, plastic, lens flares, text, border or modern objects. A barely perceptible change of expression: interrupted mid-page by a bird beyond the window, listening with a hint of quiet intelligence and thought, eyes following her slight turn toward the bamboo, no side-eye. 青白月色薄衫，旧木，纱帘，光透过雨后的竹叶，肤色自然，空气澄净。Muted grey-brown wood, cool white silk with soft pale blue binding, very softly dappled daylight on the desk, true green leaf translucence. Face in very soft bounced light.",
+  "refs": [
+    "originals/daiyu_book.png",
+    "originals/archive/before_rain/scenes/xiao_4_day.png"
+  ]
+}

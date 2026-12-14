@@ -1,0 +1,127 @@
+{
+  "xiao_1_loop": {
+    "coverage": 0.36619,
+    "mask": "fae9e645f7c6105d8cdae43f31852c7d4d0438c3e51f2ebb79d547cba4079212",
+    "movie": "b16020c61c683ab92f6199e5f82d40c6e3547b7a02bda1ec350254c24849191f"
+  },
+  "xiao_2_loop": {
+    "coverage": 0.20839,
+    "mask": "cd9e041dc940fec92d8431825b0dc56a46c102e924fd195fa733c4ea4e9138f4",
+    "movie": "e510f5ec760b877ff9e34122f56a1d0561ae5b2b991420681088b48e5eae48e1"
+  },
+  "xiao_3_loop": {
+    "coverage": 0.0632,
+    "mask": "0c6e06fd65bb232b78e494fdabf8cf344e95d16e336becd9c3b49d5805c0dff9",
+    "movie": "68dd3855d9bd532d87f39dbbfd19add7d453425d108f21860d3d38a67d901060"
+  },
+  "xiao_4_day_loop": {
+    "coverage": 0.09609,
+    "mask": "ae9b3e733745c884d7e0b74cf52581c73ac8af3a16643874266659b81a44818d",
+    "movie": "bc9efc7834d8bf234a27475fa2d166ce8f5085524fa8959c6574bca9d07b288b"
+  },
+  "xiao_4_night_loop": {
+    "coverage": 0.09609,
+    "mask": "39f3775193516d88e6e6f7cb0853144d5a175684a911702b52a743fb202fe493",
+    "movie": "c778df4546777869928a5efd33c7340462404a645dcc592467f121e39a953a0a"
+  },
+  "yi_1_loop": {
+    "coverage": 0.17747,
+    "mask": "5e76d03380dd56fabf673d2c52b388c76c93a1e9879fe870b2208cb349a06619",
+    "movie": "e9488b71ce150037f4eaba270bcd474f245366e8b799d7cb044f51bd0dae0abb"
+  },
+  "yi_2_loop": {
+    "coverage": 0.20752,
+    "mask": "aec5ab5885c2a8e1d4bf9df58c46371bcea19b0893a971b810e5d7a35bc0f729",
+    "movie": "7606daab8dbf205d4c7d73f0c6d80a8c0e27e4b2e895b446cdeec73e3b91c71a"
+  },
+  "yi_3_loop": {
+    "coverage": 0.07031,
+    "mask": "3e6f5bcb942942774230437ae228a850236f81b02767ca5e3fb85cfba1bbcb72",
+    "movie": "88c98cdaa782af804c5b589796a6f2c808ba9c526cec94fd2698e9c7170e158c"
+  },
+  "yi_4_day_loop": {
+    "coverage": 0.0578,
+    "mask": "ca414c44113ba11c837bfab835ffadebdab5acd5e3b0b3d1401bdef6ea21cd47",
+    "movie": "de4d0164fd19328dcd7d05dee8d1410cbe79a1d881834369426692ce43c9f51d"
+  },
+  "yi_4_night_loop": {
+    "coverage": 0.04216,
+    "mask": "42a892b49ce1c945ccc52476d6e6296678b8c6cb0aad21112948c93f45319df5",
+    "movie": "ae687248b56b37c1ac02fe8917e3ee7ae90c535efd283477ce0f4b4e900349b8"
+  },
+  "heng_1_loop": {
+    "coverage": 0.10651,
+    "mask": "29679e1f729ef9e00163e564e323f8f8e4194d15bea57f4aed2837708fb6a112",
+    "movie": "77049725c070b40be92dc71d305bf81f5998777ac6aef5e2bc7fa5e8f5985e86"
+  },
+  "heng_2_loop": {
+    "coverage": 0.33992,
+    "mask": "2ecf753636efc35ed02eeea589598464aecafd9c79f0210ed262254eda7c9bb9",
+    "movie": "b16de7db44d9ca963a44c091d056e1b7ff69640dfd9bb2a790436f0e300224f8"
+  },
+  "heng_3_loop": {
+    "coverage": 0.12385,
+    "mask": "a50230873a0f647c33ae73dc932f1e6f37bd536ef3ad24a816cf977a22124790",
+    "movie": "b51ebd6d5a5fb4e7404d9cc7decc377a5e41b13f312869fa61af9955a6a4a03b"
+  },
+  "heng_4_day_loop": {
+    "coverage": 0.01625,
+    "mask": "c5fc17fc1c2cbaa9d9b3ca43e84989b2e6ec5aae4a47212cae6a59ab20503999",
+    "movie": "429ae60a056bba39c17ee0c0d3d0772e10f764812c17c51423091f9f270f9a53"
+  },
+  "heng_4_night_loop": {
+    "coverage": 0.01781,
+    "mask": "10dba1364841f65ccc5208d714fc970fb41414d6093cf9e92a7a6bd5bbcd861a",
+    "movie": "ac9ab75777f1337a2f62d1571d4e54b5692cb96fb7e311a6782138538134afe9"
+  },
+  "daguan_loop": {
+    "coverage": 0.0718,
+    "mask": "f4c2267071002448cf71fb7a73ceb6ae5e36faf2be0be56f1d68e9135c1c7489",
+    "movie": "d71330cadced68dd0687449256b0e1a049a6d7151af6830e7f07f0752c5cff1a"
+  },
+  "qinfang_loop": {
+    "coverage": 0.3551,
+    "mask": "69aa94a781458cdbff536e53aa91c4f6ac20623db609cf339a3e2aaf71603006",
+    "movie": "6f0680127182de4d3ceb41f28a79605d6107420adad8ed0248e4d4c571fc182a"
+  },
+  "qiushuang_loop": {
+    "coverage": 0.07562,
+    "mask": "9d4a887372271738434b4c0dc1dbf8f3489fe2a1e33e2f7a389a145dec2717aa",
+    "movie": "e867444bc6139d00f0d7e3a704989fec85b7c96b7fbf242b82ca51ac6c77f23b"
+  },
+  "daoxiang_loop": {
+    "coverage": 0.05079,
+    "mask": "66e2dd157f0c599f8840457519596bbc32706cd30273bd2dadfe1d00fc4b79e4",
+    "movie": "288327fdf79ad9f9ae4b50294b1c1f70a98d33164368dc04a4c558b589985f32"
+  },
+  "ouxiang_loop": {
+    "coverage": 0.26412,
+    "mask": "29626ed504f1bcfe1aa972c759892637f213352596998d68e93c87d11e334178",
+    "movie": "c1d5b730152fbfb6d5fbc04c15b5c28f0aa81be975aa9d446956421ddd4e3a16"
+  },
+  "longcui_loop": {
+    "coverage": 0.11836,
+    "mask": "6aed81fb5208bd7e3875edcf0c23bded83d5c3a14c2667261580a75b9001b3dc",
+    "movie": "f083ebbd3f303fccd5cd8d46c223b65410847d09309d920798247526be31634d"
+  },
+  "nuanxiang_loop": {
+    "coverage": 0.18352,
+    "mask": "9f4c3e6bf3c70a3c67f4b21119bb9c1924bb990f2e68fb437233fea3a892fea8",
+    "movie": "d4a543ff71a5a61885bcda7cb29ebbd8627ccfa2ca24038bc82f8dd600423068"
+  },
+  "fengjie_loop": {
+    "coverage": 0.03971,
+    "mask": "49cdbfc3cddd62a09e32ca9cb63eeb8ba4fb8cecb4e1d9ce3249d586128bf0eb",
+    "movie": "236f443f2de0b0e3d9da8e8fea254c870e44500dedf221b52abc340ce86f2ad1"
+  },
+  "taixu_loop": {
+    "coverage": 0.19642,
+    "mask": "7cd5d8cc07eccc54f982556266396b0606a40e20ca9d9fa7f846134a665226ed",
+    "movie": "da3456c32eb9522b2523f640f21bf092e5a50bcc7773ef7e4cfd8a3cd226fcca"
+  },
+  "ziling_loop": {
+    "coverage": 0.29121,
+    "mask": "7c936eb8b927fb265e457c277c230dbbbdea702e914fc443e1868f275b9a5a53",
+    "movie": "a232ad7aa95227f72c331a59860346f77f327f6b2b282d8945c8aee16dba7ac1"
+  }
+}

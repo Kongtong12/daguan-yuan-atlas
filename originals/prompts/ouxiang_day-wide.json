@@ -1,0 +1,7 @@
+{
+  "name": "ouxiang_day-wide",
+  "prompt": "OUTPAINT precisely, horizontal 2.40:1 ultra-wide photograph. The two flat grey side strips of reference 1 must BOTH be COMPLETELY FILLED, edge to edge, with a seamless continuation of this real historical Chinese garden. The central 74 percent must stay pixel for pixel at its original location. Do not zoom or move any part of the scene. Match perspective, shadows, details and brush of light, same exposure and season. NO people, text or borders. On the left, continue the arched bamboo bridge. On the right, add reeds on the lotus pond, willow boughs, rich reflected color. Same natural daylight.",
+  "refs": [
+    "originals/iterations/references/ouxiang_day-guide.png"
+  ]
+}

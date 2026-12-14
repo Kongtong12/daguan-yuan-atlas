@@ -1,0 +1,7 @@
+{
+  "name": "7-west",
+  "prompt": "Vertical 3:4 fragment of a Chinese costume photograph. Continue the background upwards and to the LEFT outer edge. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+  "refs": [
+    "originals/negatives/7/west-guide.png"
+  ]
+}

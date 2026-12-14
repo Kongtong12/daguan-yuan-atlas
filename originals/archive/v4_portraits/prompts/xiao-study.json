@@ -1,0 +1,8 @@
+{
+  "name": "xiao-study",
+  "prompt": "Refine this costume turnaround for a high-end Chinese literary film, same photographic style. Place the exact fictional character in reference 1 into ALL THREE views in the clothing study of reference 2. A young girl, 12 or 13, visibly younger than in the costume reference. Small fine face, soft cheeks, wisp brows, white blossom hairpin, sheer silk robe over a fully opaque light duck-egg blue Han outfit, a book held gently in both hands. Keep the same composition, clothing and subtle embroidered detail and body poses as in reference 2, exactly three evenly spaced full bodies from crown to shoes: straight front, pure left-facing profile, and back. All three are the same age, the SAME person same hair, same costume, same proportions and same posture, gentle expressions. No other props than those shown. White studio cyclorama with subtle contact shadows. Same portrait studio artistry and natural light as reference 1. No text, no graphics, no cropped hems or heads. Wide 3:2 frame.",
+  "refs": [
+    "originals/daiyu_book.png",
+    "originals/iterations/references/xiao-study.png"
+  ]
+}

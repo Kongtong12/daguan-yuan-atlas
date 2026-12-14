@@ -1,0 +1,8 @@
+{
+  "name": "yi_2_night-wide",
+  "prompt": "OUTPAINT precisely, horizontal 2.40:1 ultra-wide photograph to all four edges. The two flat grey side strips of reference 1 must BOTH be filled completely with an invisible CONTINUATION of this traditional Chinese garden. Preserve source pixels of central 74 percent at same location, NO zoom, no recomposition, center of original photograph aligns with center of full output, entire top of sky and bottom of paving remain. Fill full width only by extending the photograph left and right. Do not add frames or gray lines. Continue all lines at the same vanishing points, same light, lens, scale and textures, painstakingly realistic detail. No figures no text. Continue the overhanging flowering crabapple and scholarly rocks on left, and rolls of deep green plantain leaves over a dark vermilion curved gallery on the right. The second reference is the EXACT geometry and contents for the missing wings, now relit for night to match the first image: moonglow and warm red lanterns with reflections on wet pavement.",
+  "refs": [
+    "originals/iterations/references/yi_2_night-guide.png",
+    "originals/expansions/yi_2_day-wide.png"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "12",
+  "prompt": "Create one completely original cinematic portrait, standalone vertical 3:4 photograph, full native 1536×2048 pixels (2K or higher). Use the reference ONLY for the realistic analog film emulsion, grain, skin texture and palette. Do NOT reuse any person, hairstyle, set or composition. The person below is fictional and Chinese. One close film still from a long-lost masterpiece of 1980s mainland Chinese classical cinema, an intimate performance of Dream of the Red Chamber set in a late Ming noble household. This is one single full-bleed image, NO GRID. 85mm prime, chest-up medium close-up, eyes in exquisite focus, full top of hair included with just a little breathing room, textured woven silks and individual strands of black hair. Natural light actually coming from the location, photographic falloff, rich velvety darks, warm silver-halide print highlights with the finest visible 35mm grain, skin with real living fine pores and irregularities. Acutely observed, utterly beautiful, humane and natural, an unposed and unrepeatable moment. Distinct period Chinese beauty. Absolutely avoid airbrushed skin, glossy digital costume drama, beige washed-out haze, contemporary bangs, Korean beauty filters, lacquered lips, eyeliner, overdone blush, surgically pointed jaw, celebrity likeness, Qing Manchu palace hairstyles, glitter, text, borders, subtitles, graphic design or illustration. 秦可卿. A young lady aged 20 with softly full cheeks tapering to a graceful oval, delicate arched brows, gentle limpid eyes lost in an elusive distant sadness, mysterious and extraordinarily beautiful. Her body is turned away slightly as she looks back in thought. Folded black hair, subtle amber ornament. Fully dressed, layered cross-collared robes of muted smoky violet silk, lavender and soft slate, a gauze overrobe lined in opaque silk. Behind her a veiled heavenly terrace with pale carved white marble balustrade over soft cloud, tendrils of incense smoke, translucent painted gauze screen with a faint ancient landscape. A real historical cinematic set with physical fog.",
+  "refs": [
+    "originals/archive/v4_portraits/album1.png"
+  ],
+  "canvas": [
+    1536,
+    2048
+  ],
+  "faceOrigin": [
+    225,
+    130
+  ],
+  "nativeLayers": [
+    {
+      "name": "12",
+      "prompt": "Create one completely original cinematic portrait, standalone vertical 3:4 photograph, full native 1536×2048 pixels (2K or higher). Use the reference ONLY for the realistic analog film emulsion, grain, skin texture and palette. Do NOT reuse any person, hairstyle, set or composition. The person below is fictional and Chinese. One close film still from a long-lost masterpiece of 1980s mainland Chinese classical cinema, an intimate performance of Dream of the Red Chamber set in a late Ming noble household. This is one single full-bleed image, NO GRID. 85mm prime, chest-up medium close-up, eyes in exquisite focus, full top of hair included with just a little breathing room, textured woven silks and individual strands of black hair. Natural light actually coming from the location, photographic falloff, rich velvety darks, warm silver-halide print highlights with the finest visible 35mm grain, skin with real living fine pores and irregularities. Acutely observed, utterly beautiful, humane and natural, an unposed and unrepeatable moment. Distinct period Chinese beauty. Absolutely avoid airbrushed skin, glossy digital costume drama, beige washed-out haze, contemporary bangs, Korean beauty filters, lacquered lips, eyeliner, overdone blush, surgically pointed jaw, celebrity likeness, Qing Manchu palace hairstyles, glitter, text, borders, subtitles, graphic design or illustration. 秦可卿. A young lady aged 20 with softly full cheeks tapering to a graceful oval, delicate arched brows, gentle limpid eyes lost in an elusive distant sadness, mysterious and extraordinarily beautiful. Her body is turned away slightly as she looks back in thought. Folded black hair, subtle amber ornament. Fully dressed, layered cross-collared robes of muted smoky violet silk, lavender and soft slate, a gauze overrobe lined in opaque silk. Behind her a veiled heavenly terrace with pale carved white marble balustrade over soft cloud, tendrils of incense smoke, translucent painted gauze screen with a faint ancient landscape. A real historical cinematic set with physical fog.",
+      "refs": [
+        "originals/archive/v4_portraits/album1.png"
+      ],
+      "asset": "originals/negatives/12/face.png",
+      "sha256": "dc33208af50664a485c8fc20630c856057e64678974b1bd50fcac76d8dbf7aa2",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "12-west",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the LEFT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/12/west-guide.png"
+      ],
+      "asset": "originals/negatives/12/west.png",
+      "sha256": "9c77295bed24be904eba4d9bc0a01585b2a7655b627aadd1644fa2132f348141",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "12-east",
+      "prompt": "Portrait upright photo fragment 3:4. Continue the background a little upwards and toward the RIGHT outer edge. The complete portrait extends off-frame. Keep this precise person's position absolutely fixed even if cropped, this is a fragment. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/12/east-guide.png"
+      ],
+      "asset": "originals/negatives/12/east.png",
+      "sha256": "8197edd315ac12a2a02f022cd327a13db4e79b377339818e3f50fef72b2c846f",
+      "native": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "name": "12-lower",
+      "prompt": "Horizontal photo fragment exactly 3:2. This is the LOWER PART of a fully clothed period Chinese portrait. Extend the shoulders and the existing folded brocade garments DOWN through the grey space, chest in traditional crossed robe and draped sleeves only. Do not add a head or face or hands, no changes to zoom or framing. Keep all visible cloth patterns and precise collar lines, colours and borders continued, period appropriate texture. No new jewellery or props. Outpaint ONLY the empty flat grey region of the reference, from edge to edge, fill ALL gray including corners. Strict registration: do not move, recenter, resize, zoom or repaint the existing photograph, pixel for pixel, match the exact composition and the grain, colour, texture, atmospheric lighting and contrasts of this frame of Chinese 1980s 35mm film. No text, borders or graphics.",
+      "refs": [
+        "originals/negatives/12/lower-guide.png"
+      ],
+      "asset": "originals/negatives/12/lower.png",
+      "sha256": "b948aedf4b5bc2e3b70bc8ad26f12cc9b4c9a2dcb6b2a30f1ea45071c4ca1ee2",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "sha256": "9a5e7815bb15777ca9dea232e03869afdd50197e4c5dec84ad02bb91b8bc984d"
+}

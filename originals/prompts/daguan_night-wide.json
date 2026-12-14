@@ -1,0 +1,8 @@
+{
+  "name": "daguan_night-wide",
+  "prompt": "OUTPAINT precisely, horizontal 2.40:1 ultra-wide photograph. The two flat grey side strips of reference 1 must BOTH be COMPLETELY FILLED, edge to edge, with a seamless continuation of this real historical Chinese garden. The central 74 percent must stay pixel for pixel at its original location. Do not zoom or move any part of the scene. Match perspective, shadows, details and brush of light, same exposure and season. NO people, text or borders. Continue the dark pines and crags on the two sides of this symmetrical court, gilded palace wings, no new gates. Night pass. Match the exact outlines and objects of BOTH WINGS of the second image, adjusting their light for the night in image 1.",
+  "refs": [
+    "originals/iterations/references/daguan_night-guide.png",
+    "originals/expansions/daguan_day-wide.png"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "baochai_book-lower",
+  "prompt": "Please OUTPAINT ONLY THE GRAY to complete this fragment of a radiant contemporary Chinese art film. The MOST important thing: the open blue embroidered BOOK at the right is a FULL LARGE BOOK held in the girl's hands, its navy blue silk cover continues ALL THE WAY down to the bottom right corner. A delicate natural right hand in the lower foreground holds the bottom left corner of this book, fingers visible on front cover. The book occupies the lower right 40 percent of the image. No writing, no text. Keep existing pixels and placement of gold lock on silk and the open book exactly as seen, precisely extend the brocade gown, flowers, hand and large open book. Do not show the head or change the camera. Fully eliminate ALL grey. Matching side backlight, woven silk, 3:2 horizontal, 1536 x 1024.",
+  "refs": [
+    "originals/negatives/baochai_book/lower-guide.png"
+  ]
+}

@@ -1,0 +1,1224 @@
+{
+  "daguan_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "daguan_night": "7f7efb55c449eeb1348011acd62c985b100bb5682de4e966324893fc94c07c12"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 53012,
+    "inference_frames": 121,
+    "steps": 33,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.15,
+    "noise": 0.172,
+    "schedule_steps": 33,
+    "vae_tile": 544,
+    "prompt": "Hundreds of tiny glowing Chinese palace lanterns along a ceremonial terrace swing back and forth in the wind at night. Candle lights flicker, casting dancing light along the golden palace eaves and the marble arch. Thin incense mist drifts past the columns. Static camera, fixed viewpoint. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5467,
+    "inference_seconds": 49.38,
+    "diffusion_sha256": "61caf332139e762b56b9da4b8e4c01fb7ffa9a10bcb972ea34e4a6075ef5f1eb",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "d71330cadced68dd0687449256b0e1a049a6d7151af6830e7f07f0752c5cff1a",
+    "median_delta": 0.3584,
+    "p95_delta": 1.0965,
+    "largest_delta": 1.1807,
+    "seam_delta": 1.2979,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "daoxiang_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "daoxiang_day": "30cd497166235b0f1920386e35b3018cbbd219acad9e89b76e8589d578e755c8"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72147,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Static tripod. Fixed camera. The foreground shallow brook is rippling, a small blue-green linen wine banner hanging from a slanting bamboo twig stirs gently among apricot flowers. Detailed live action natural light. No camera motion.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 45.77,
+    "diffusion_sha256": "94902094fe6c876a89676950c13cf01c7dee893d8d19ebc133acd4df7d161358",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "37750879722fdfcc4cb0081a8598c69ebf5c1e812f08252262d6a8f1ce5cae6c",
+    "median_delta": 0.3176,
+    "p95_delta": 1.0666,
+    "largest_delta": 1.2368,
+    "seam_delta": 0.7914,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "fengjie_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "fengjie_day": "555125d05f05a9ac00ba5fa0c4c30fc66e0961af8d4e59369b3d505f9fe3058f"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 53019,
+    "inference_frames": 121,
+    "steps": 33,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.15,
+    "noise": 0.172,
+    "schedule_steps": 33,
+    "vae_tile": 544,
+    "prompt": "A twisting white plume of incense smoke rises and swirls in the air from a bronze crane incense burner, drifting in front of the red columns of the house. Heavy embroidered silk curtains billow and flutter in the breeze. Static camera, fixed viewpoint. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5472,
+    "inference_seconds": 42.46,
+    "diffusion_sha256": "95ab43cee0ecec9767b372acd450f1ed7f8d9618bbed630127821ef4d48be6bf",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "236f443f2de0b0e3d9da8e8fea254c870e44500dedf221b52abc340ce86f2ad1",
+    "median_delta": 0.1765,
+    "p95_delta": 0.7694,
+    "largest_delta": 0.8534,
+    "seam_delta": 0.8252,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "heng_1_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "heng_1_day": "5d16df2978ce9ab21dfcf700509b90ad6cf89082c2c116eaaca0ddc7cee5155b"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 45726,
+    "inference_frames": 121,
+    "steps": 35,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.55,
+    "noise": 0.224,
+    "schedule_steps": 35,
+    "vae_tile": 544,
+    "prompt": "The plants move in the wind. A gust of strong wind suddenly blows through dense green leaves hanging over the rocks. Leaves sway back and forth in the foreground, branches shake, and a few leaves fall slowly past the camera. Wind ripples through the foliage. The leafy shadows dance across the mossy stones in the flickering sunlight. Static camera. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5473,
+    "inference_seconds": 48.08,
+    "diffusion_sha256": "67a41103a0ee8678e084d21c1584a858c2c9fbb70a6c9e73181c6466fd7beed3",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "77049725c070b40be92dc71d305bf81f5998777ac6aef5e2bc7fa5e8f5985e86",
+    "median_delta": 0.6649,
+    "p95_delta": 1.3068,
+    "largest_delta": 1.7424,
+    "seam_delta": 0.9093,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "heng_2_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "heng_2_day": "028568118135595982fd56cb40bd9d5b91edf7b0cb6777bff03f6a6721c34482"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72140,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Waves of breeze run through dense hanging green vines. Strands of ivy and herbs along the eaves of a plain wooden residence sway gently, shifting their intricate shadows over the matte flagstones and pebble paving. Daylight is soft and clear. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5470,
+    "inference_seconds": 43.79,
+    "diffusion_sha256": "fc766bd7c3c31aa55f5638adf9052afa8323ae4245ca334a8149e7003b50ee3f",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "e1437ea28dd0e556d933dc6cf7f63d7cc52ad215c22de7b8af700b9ba3bccc54",
+    "median_delta": 0.2556,
+    "p95_delta": 1.0252,
+    "largest_delta": 1.1976,
+    "seam_delta": 0.7803,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "heng_3_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "heng_3_day": "95adde1940e1dff02650e61c45c8a1930f438e363b9efedaac566ba2dc4da293"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 18682,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 3.65,
+    "noise": 0.148,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "A soft blue cloth curtain stirs gently in a breeze at the opening of a timber lattice doorway. A girl sits still far inside the simple white room. Dappled light moves across the threshold. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 42.75,
+    "diffusion_sha256": "cdec78544d6679abc1f1d8c86e74762073350c9c46203727efad9f3ad1cdc3b2",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "b51ebd6d5a5fb4e7404d9cc7decc377a5e41b13f312869fa61af9955a6a4a03b",
+    "median_delta": 0.5867,
+    "p95_delta": 0.9086,
+    "largest_delta": 1.1154,
+    "seam_delta": 1.168,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "heng_4_day_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "heng_4_day": "d87ebe9b1b507155ed0d2364d2fe22d2f854623e66c5bfa396452daab3ea3fd7"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72145,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "A serene Chinese girl with a gold pendant sits at a desk in a quiet white room reading. Her lips stay closed and her gaze is steady. She breathes gently, eyes lowered to the book. Daylight fluctuates softly on the wall, a few delicate yellow flowers in a vase tremble slightly. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 50.18,
+    "diffusion_sha256": "ef0579243b9678ef016c152030fbb0b1e179ad1e7f3b12b579d315f6b39f7df2",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "fb3926931a83a437e836d6ff1f33ca63088fb8a9daca8dc69231577594be1cf8",
+    "median_delta": 0.2647,
+    "p95_delta": 0.7027,
+    "largest_delta": 0.8558,
+    "seam_delta": 0.8864,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "heng_4_night_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "heng_4_night": "47e1ef31f82988bfc45ffb807c1b715f802c50bfc8a2de0d54d7fb84d3881615"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72146,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "A Chinese girl sits perfectly still in a white room reading at night, breathing softly, lips closed, eyes down. Snowflakes drift outside the window. The flame of a single oil lamp flickers, warm reflections dance over a white pottery vase, pale yellow chrysanthemums and the girl's face. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5473,
+    "inference_seconds": 54.63,
+    "diffusion_sha256": "b80e1946ca63c9643b594391a5c742b5532e012691b5631e9fecb4f5f4c16729",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "c79524fc1ce3f310fc67e4a3f38bce63c1b500bd9726621839257c75059729ad",
+    "median_delta": 0.1817,
+    "p95_delta": 0.4957,
+    "largest_delta": 0.6153,
+    "seam_delta": 0.4973,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "longcui_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "longcui_day": "56ef3fd635952cee32f85b65c9d57606f0d7479fc0015b9e383e311358700d8a"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 53017,
+    "inference_frames": 121,
+    "steps": 33,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.15,
+    "noise": 0.172,
+    "schedule_steps": 33,
+    "vae_tile": 544,
+    "prompt": "Many small snowflakes drift down among dark pine trees and red plum blossoms. A branch of red blossoms trembles in the cold air. A slender wisp of white tea steam curls upward from an open monastery window against the grey tiles. Static camera, fixed viewpoint. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5472,
+    "inference_seconds": 43.72,
+    "diffusion_sha256": "f6133e7e077e1ae2ccf2955a0eaa5c4a33bc2b0327fe9ee98d48327b9bf80b9f",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "f083ebbd3f303fccd5cd8d46c223b65410847d09309d920798247526be31634d",
+    "median_delta": 0.2838,
+    "p95_delta": 0.8565,
+    "largest_delta": 1.0742,
+    "seam_delta": 0.783,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "luxue_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "luxue_night": "a6ae52fabfc4feec9b5363000eca3d0a8f405312c70e570797677880d2b602bc"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72149,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Heavy snow is falling. Hundreds of large individual white snowflakes swirl down in front of the camera and land on the dark cold pond. Snow settles on reeds. A warm stove fire flickers in the waterside pavilion. The reeds bend slightly in the wind. Static camera, fixed viewpoint. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 42.36,
+    "diffusion_sha256": "572a6d7ff770562d3164a2809c90d58998bd29ec4a769141a5bf785d48a0b248",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "7a507269b638ac33a7c4a6da8d12bb12e6b476f82a04c6db95ff0ba20ac930c8",
+    "median_delta": 0.6958,
+    "p95_delta": 1.4602,
+    "largest_delta": 1.6668,
+    "seam_delta": 1.1121,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "nuanxiang_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "nuanxiang_day": "bba1eddfcd6f3d6777cc5e53c66018b4b0fab876665bd7b89e724113bbcf66d7"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 78499,
+    "inference_frames": 121,
+    "steps": 33,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.3,
+    "noise": 0.175,
+    "schedule_steps": 33,
+    "vae_tile": 544,
+    "prompt": "The thin white gauze curtain on the right sways back and forth in a gust of wind. The water sparkles in the sunshine with waves and ripples. Tall grass sways in the wind outside the open window. Reflected light shifts over an unfinished silk painting and a rack of brushes. Static camera, fixed viewpoint. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5475,
+    "inference_seconds": 45.79,
+    "diffusion_sha256": "10100721c14a6c21a98fee9d05f4749b8e351beb5cd7d46d42e155c8ee3c757b",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "d4a543ff71a5a61885bcda7cb29ebbd8627ccfa2ca24038bc82f8dd600423068",
+    "median_delta": 0.7065,
+    "p95_delta": 1.1891,
+    "largest_delta": 1.4421,
+    "seam_delta": 1.3798,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "ouxiang_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "ouxiang_night": "ecfa85031324ed1fa7ecfb34b10d835afb6c1332f824e90883b1052843ad6e16"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72148,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Autumn at a waterside theatre, moonlight, amber lanterns reflected on the pond. Gentle flowing ripples break the glowing reflection of the pavilion, lotus leaves and willow tips sway. Fixed camera. No snow. Photographic detail.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 46.88,
+    "diffusion_sha256": "2d2551369a5ab3c770d3ac92af1cb0e49be34a686e830fabe0a59d02cd31a75c",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "3653105c41feca2a0650f1d6089b4875f271abbb33a04ec8c28c1b9843a3f3dc",
+    "median_delta": 0.8289,
+    "p95_delta": 1.4879,
+    "largest_delta": 1.5756,
+    "seam_delta": 1.4542,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "qinfang_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "qinfang_day": "a293f647ef6c285c9e0860578ef8de0fa42ba5cfae850342d6a678f7611aa3e2"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72148,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Small pink flower petals float downstream on a tranquil stream. A few pale pink petals fall gently through the air like snow. Soft ripples spread over the glassy surface of the stream. Beautiful shimmering reflections of the old stone bridge in the water. Flowering branches rustle gently in the sunlight. Static camera, fixed viewpoint. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 50.92,
+    "diffusion_sha256": "378710dc42d49fe256e252b19cc7065163b21bfa9b1eb6538a9d45ef207bfd9e",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "8ff26c2fb56dbebfb13994b923b5244630f1d0d87f0423e1af3b1d2ba36a9e1d",
+    "median_delta": 0.6573,
+    "p95_delta": 1.3303,
+    "largest_delta": 1.56,
+    "seam_delta": 1.1699,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "qiushuang_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "qiushuang_day": "873d145d94e3f75e14951118b7634a6bda565b53d1375c8f9ebb232b32952460"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 53014,
+    "inference_frames": 121,
+    "steps": 33,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.15,
+    "noise": 0.172,
+    "schedule_steps": 33,
+    "vae_tile": 544,
+    "prompt": "A strong autumn wind blows through an open study, lifting and billowing translucent curtains. Golden leaves on tall plane trees outside flutter. Loose edges of paper lift gently on the marble table. Static camera, fixed viewpoint. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5472,
+    "inference_seconds": 44.7,
+    "diffusion_sha256": "50d514f8418e1eb5560d519cf4e33e083ff4b6fca31c3f62593a75bb089395c6",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "e867444bc6139d00f0d7e3a704989fec85b7c96b7fbf242b82ca51ac6c77f23b",
+    "median_delta": 0.6091,
+    "p95_delta": 1.0928,
+    "largest_delta": 1.2277,
+    "seam_delta": 1.1932,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "taixu_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "taixu_day": "4bc61f0f173d9471c6d5353fb2977a5b26d0363d0e51e2c84eabd8dd88fc11c9"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72153,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Great clouds of pale mist billow between the pillars of a monumental carved marble arch on a mountain pass. Dense flowing clouds roll across the base of the arch and the steps. A palace emerges through the moving mist. Static camera, fixed viewpoint. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 44.52,
+    "diffusion_sha256": "22a3205d495d1492b9de146b62bd0f561bfb765a8c5225bd305f4911578c83b2",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "52ce4a4c3535aebe0543a0a66e0f64fc7a14a6ad2a21ef3d5ffaa48ba2a68ff1",
+    "median_delta": 0.0839,
+    "p95_delta": 0.6939,
+    "largest_delta": 0.8599,
+    "seam_delta": 0.7343,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "xiao_1_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "xiao_1_day": "da466da587fd174d2e6afa0140e75ff9d761d9978c9c0599098800d836520fd8"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 52518,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.1,
+    "noise": 0.16,
+    "prompt": "A gust of strong wind suddenly blows through the dense green bamboo on both sides of a damp stone path. Glossy bamboo leaves sway back and forth in the foreground. Flickering leaf shadows dance softly on white plaster and across wet stones. Leaves whip and bend in the wind, raindrops drip off the branches. Static camera. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5470,
+    "inference_seconds": 44.56,
+    "diffusion_sha256": "4d2ae08014c2a3db8173794d2e39920a46940a9e44cb4c79f806543a9abf190d",
+    "vae_tile": 544,
+    "schedule_steps": 32,
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "b16020c61c683ab92f6199e5f82d40c6e3547b7a02bda1ec350254c24849191f",
+    "median_delta": 0.3713,
+    "p95_delta": 1.1314,
+    "largest_delta": 1.3536,
+    "seam_delta": 0.9681,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "xiao_2_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "xiao_2_day": "1b6995a33189d6b00417b9414dab0c1ea46787ffba788cb8d7091b9622956927"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 18664,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 3.65,
+    "noise": 0.148,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "A sparkling brook pours vigorously over mossy stones in the lower left. White droplets splash, clear water ripples and flows across the foreground. A small bamboo bird cage swings slightly under the right hand eaves, pear blossom twigs and green leaves stir in the breeze. A wooden study stands in the distance. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5473,
+    "inference_seconds": 48.79,
+    "diffusion_sha256": "b191e00dd134628ebce8ddc771ce3ce68f4b17f65b693620b82ce89b102b0cd9",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "e510f5ec760b877ff9e34122f56a1d0561ae5b2b991420681088b48e5eae48e1",
+    "median_delta": 0.5874,
+    "p95_delta": 1.3044,
+    "largest_delta": 1.4313,
+    "seam_delta": 1.0855,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "xiao_3_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "xiao_3_day": "7eea9fb74db7df7be7065e136a69eb06ecc902312194d5b844087dc5a4a1c1d8"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 18666,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 3.65,
+    "noise": 0.148,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "In close view bamboo branches move back and forth in the wind. Their shadows sway gracefully across the translucent pale green silk of old wooden lattice windows. Through the square opening at the center, a distant girl quietly reads, gently shifting one page of her book. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 43.52,
+    "diffusion_sha256": "cec4699602910295a8b03876750f9037683dc29637adbf09817061751ba04632",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "68dd3855d9bd532d87f39dbbfd19add7d453425d108f21860d3d38a67d901060",
+    "median_delta": 0.2287,
+    "p95_delta": 0.7879,
+    "largest_delta": 0.9496,
+    "seam_delta": 0.7915,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "xiao_4_day_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "xiao_4_day": "61515eead36ea109ca00c33473387177450609ff4fa90086749615c9547a7b57"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72135,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Static tripod. Fixed camera. Outside the window green bamboo leaves sway very slightly in the breeze. The reader and her book remain perfectly still. Detailed live action natural light. No camera motion.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5473,
+    "inference_seconds": 60.67,
+    "diffusion_sha256": "de5bad07e785c3aa7bc2edaf95f19f97d160604f7871361e6c501eef5ec24e1f",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "436c350128d13a1df4a6695bf7155df0e5795824286d47cfdebb411c91adbee9",
+    "median_delta": 0.1188,
+    "p95_delta": 0.6773,
+    "largest_delta": 0.8955,
+    "seam_delta": 0.7374,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "xiao_4_night_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "xiao_4_night": "e60570118978fefff029971924acd35a4f3ef772514349b02ef6a8b4d8c58c15"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72136,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Static tripod. Fixed camera. Cool steady rain falls beyond the window, a small warm candle flickers inside a translucent lamp. The reader and her book remain absolutely still. Detailed live action natural light. No camera motion.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 50.84,
+    "diffusion_sha256": "1744b385674c6ceaf25d12c3602ba5503a1e2da5e17cb4bea61a15628ef42acf",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "127c428c8b862969a2647a23dab180cd258e1117ef4b51a9e719eb9d35c3169d",
+    "median_delta": 0.0348,
+    "p95_delta": 0.4103,
+    "largest_delta": 0.5368,
+    "seam_delta": 0.6029,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "yi_1_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "yi_1_day": "67f971d512efbecfca9c78bc25958066f0d4fd0b9f496fe27ec080b2fd7c4041"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 18670,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 3.65,
+    "noise": 0.148,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "A gentle breeze sways long green weeping willow branches in front of a sunlit white plaster wall and an old vermilion gate. Shadows of willow leaves sweep across the wall. Beyond the gate, a garden rockery remains still. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 42.06,
+    "diffusion_sha256": "14c4b3441ce251438f6f4de926ad79298f2e370088fb3df1bcfcbb9a38670bbf",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "e9488b71ce150037f4eaba270bcd474f245366e8b799d7cb044f51bd0dae0abb",
+    "median_delta": 0.5655,
+    "p95_delta": 1.1941,
+    "largest_delta": 1.3881,
+    "seam_delta": 1.1183,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "yi_2_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "yi_2_day": "af538bc7e6cd02d6403b09bd4f7dac765e88a17ad19bab68ecc9b0fc4a5b420e"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 18672,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 3.65,
+    "noise": 0.148,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "The wind gently rustles broad glossy green banana leaves on the right. Tiny pink crabapple petals drift gently down from the flowering tree on the left and land on the paving stones. The red columns of the courtyard remain still in the sunshine. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 41.5,
+    "diffusion_sha256": "ef33c5285d9887ecf2b31a32c49101681f2d3052513022feabb1d4621a7074ea",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "7606daab8dbf205d4c7d73f0c6d80a8c0e27e4b2e895b446cdeec73e3b91c71a",
+    "median_delta": 0.2136,
+    "p95_delta": 0.91,
+    "largest_delta": 1.0509,
+    "seam_delta": 0.7621,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "yi_3_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "yi_3_day": "e222657e540d0eb1bbda977e71d419cabe6391a1220379df9c7a1101d68cdf60"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 78481,
+    "inference_frames": 121,
+    "steps": 33,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.3,
+    "noise": 0.175,
+    "schedule_steps": 33,
+    "vae_tile": 544,
+    "prompt": "At the left edge of frame a long red gauze curtain blows outwards in a strong gust of wind and sways back, billowing and fluttering in the breeze. The thin transparent cloth ripples with the movement of the air. Sunlit dust floats in the air between old carved wooden shelves. A distant boy in red is standing still. Static camera. Fine natural texture, realistic motion and lighting, quiet poetic atmosphere, 35mm film. Detailed live-action footage filmed in a Chinese garden.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5475,
+    "inference_seconds": 45.75,
+    "diffusion_sha256": "23ddfd71505be059ca0f2295cae47d67087e9a362063a5e93f2a679c7d65097d",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "88c98cdaa782af804c5b589796a6f2c808ba9c526cec94fd2698e9c7170e158c",
+    "median_delta": 0.3535,
+    "p95_delta": 0.9958,
+    "largest_delta": 1.1805,
+    "seam_delta": 1.1185,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "yi_4_day_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "yi_4_day": "1cde2412c3ea22d584baeafe799d9253e2190e1423afc01b3372926d4b564e23"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72140,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Static tripod. Fixed camera. Filtered spring light trembles on gauze and flowering crabapple reflected in a mirror. Absolutely stationary subject and his reflection. Detailed live action natural light. No camera motion.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5473,
+    "inference_seconds": 58.69,
+    "diffusion_sha256": "e85741fd34170ff8afd804b8eeefac257d52fca9c58c94e155556fd155877c70",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "ed9a3c000b931989e474ca6d429f4266dc0bf16ce5e84498b73ff88e244e0362",
+    "median_delta": 0.1224,
+    "p95_delta": 0.6208,
+    "largest_delta": 0.8254,
+    "seam_delta": 0.8464,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "yi_4_night_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "yi_4_night": "0b0b7b314fc3d3079afaee32b6bf5fc30925756525713c72c388d0a262ded194"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72141,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Static tripod. Fixed camera. Two red candle flames flicker softly in the night, gentle warm halos on the gauze bed curtain. The boy and his reflection stay completely still. Detailed live action natural light. No camera motion.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 53.32,
+    "diffusion_sha256": "cd423f68e68101aa0519e07c24b1aa4fd6f0727773a9b12c557252823eb2ffdd",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "5ce161b0a004766389c6001a88febf1d999fffb33dc3c1c2e2300656ccf44aee",
+    "median_delta": 0.0544,
+    "p95_delta": 0.3493,
+    "largest_delta": 0.494,
+    "seam_delta": 0.5789,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  },
+  "ziling_loop": {
+    "model": "Lightricks/LTX-Video-0.9.5",
+    "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+    "pipeline": "LTXConditionPipeline",
+    "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "torch": "2.5.1+cu124",
+    "precision": "bf16",
+    "inputs": {
+      "ziling_day": "cbc9de65cbaa55bf27b5fbf424e0dc60090c36a6d05baff37571f854bc3dfc7e"
+    },
+    "keyframes": [
+      0
+    ],
+    "seed": 72153,
+    "inference_frames": 121,
+    "steps": 32,
+    "size": [
+      832,
+      480
+    ],
+    "guidance": 4.05,
+    "noise": 0.15,
+    "schedule_steps": 32,
+    "vae_tile": 544,
+    "prompt": "Static tripod. Fixed camera. Ripples flow over a tranquil green pond. Slender willow boughs trail on water, water caltrop leaves drift very gently. Empty Chinese waterside pavilion. Detailed live action natural light. No camera motion.",
+    "negative": "blurry, unfocused, jitter, jump cuts, dissolves, time lapse, camera shake, distorted faces, moving lips, extra limbs, malformed hands, warping walls, cartoon, CGI, frame borders, words, subtitles, captions, watermark",
+    "peak_mib": 5474,
+    "inference_seconds": 40.95,
+    "diffusion_sha256": "4aaec61330dbad2d904e927b261ed7e6cf995af0d9afc5326b5141d9c3e508d1",
+    "frames": 92,
+    "pixels": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "duration": 3.8333333333333335,
+    "codec": "vp9",
+    "method": "xfade",
+    "overlap_seconds": 1.2,
+    "overlap_frames": 29,
+    "sha256": "a232ad7aa95227f72c331a59860346f77f327f6b2b282d8945c8aee16dba7ac1",
+    "median_delta": 0.7288,
+    "p95_delta": 1.3701,
+    "largest_delta": 1.4962,
+    "seam_delta": 1.1278,
+    "filtergraph": "[0:v]format=yuv444p,split[tail][first];[tail]trim=start_frame=29,setpts=PTS-STARTPTS,fps=24[body];[first]trim=end_frame=29,setpts=PTS-STARTPTS,fps=24[lead];[body][lead]xfade=transition=fade:duration=1.2:offset=2.62500000,scale=1280:720:flags=lanczos,unsharp=5:5:0.46:3:3:0,setsar=1,format=yuv420p[out]"
+  }
+}

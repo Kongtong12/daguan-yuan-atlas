@@ -1,0 +1,7 @@
+{
+  "name": "7-lower",
+  "prompt": "Horizontal 3:2 fragment from the middle to the bottom of a Chinese costume portrait. Complete ONLY the bottom, cloth and natural drape over torso. No new hands. No face in this crop, no other figures. Outpaint ONLY the flat grey area edge to edge; absolutely no gray should remain. Strict pixel registration, the visible part MUST REMAIN IN EXACTLY THE SAME POSITION. Do not zoom, crop, recenter or reframe. Match the exact exposure, colors, fabric, print texture and scale. No text.",
+  "refs": [
+    "originals/negatives/7/lower-guide.png"
+  ]
+}
